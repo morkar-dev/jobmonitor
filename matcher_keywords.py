@@ -1,39 +1,31 @@
 """
 Keyword-based matcher used for every job, both stages of the pipeline
-(see main.py) -- no LLM involved. Scores a candidate job posting against the
-desired profile (any junior technical role -- development, QA, or IT --
-center of Israel) using simple substring keyword matching across three
-categories: role, level, location.
+(see main.py) -- no LLM involved.
 
-"role" itself has two tiers: unambiguous words (developer, programmer,
-backend, ...) score directly, while ambiguous words ("engineer", Hebrew
-"מפתח"/"מהנדס") only count when paired with a software-context qualifier
-(see KEYWORDS["role_software_qualifier"] in config.py) -- otherwise they
-equally match hardware/mechanical/systems engineering titles, which are
-common at defense/hardware companies.
+Relevance is deliberately broad: ANY job located in Israel counts,
+regardless of role/profession -- not just technical roles. role/level/
+location are still scored (for the informational score% shown in the
+tracker), but only senior_conflict and foreign_conflict actually gate
+compatibility now. Neither role nor role_non_software disqualifies
+anything anymore -- a hardware engineer role or a job in Haifa is just as
+"compatible" as a junior backend role in Tel Aviv, as long as it's not
+explicitly foreign and not explicitly senior/management.
 
-role and location are the main signal (most postings never mention a level
-at all). "level" only adds a small bonus when the posting explicitly says
-junior/entry-level. If a posting explicitly says senior/mid-level instead,
-that's an outright disqualifier ("senior_conflict"), regardless of score.
+A posting that names a non-Israel location (and no Israeli one) is an
+outright disqualifier ("foreign_conflict") -- missing location info is
+treated as "unknown, don't penalize" (most scraped titles don't mention
+location at all, since the site itself is already Israel-specific), but
+an explicit foreign location is a real conflict, not just an absence of a
+positive signal. Likewise an explicit senior/management signal
+("senior_conflict") is an outright disqualifier regardless of everything
+else -- the candidate is still a 0-2 year junior, even though the role
+itself is now unconstrained.
 
-Likewise, a posting that names a non-Israel location (and no Israeli one)
-is an outright disqualifier ("foreign_conflict") -- missing location info
-is treated as "unknown, don't penalize", but an explicit foreign location
-is a real conflict, not just an absence of a positive signal.
-
-The candidate only wants center-Israel or remote roles, so the same
-treatment applies to a posting that names a non-center Israeli city (Haifa,
-Beer Sheva, Jerusalem, etc.) without also naming a center/remote location
-("periphery_conflict") -- a real commute-distance disqualifier, not just an
-absence of a positive signal.
-
-Score = sum of weights for matched categories (0-100).
-A job is "compatible" if score >= COMPATIBILITY_THRESHOLD and there's no
-senior_conflict, foreign_conflict, or periphery_conflict.
+A job is "compatible" if there's no senior_conflict and no foreign_conflict.
+Score is purely informational now, not a gate.
 """
 
-from config import KEYWORDS, WEIGHTS, COMPATIBILITY_THRESHOLD
+from config import KEYWORDS, WEIGHTS
 
 
 def _matches(text: str, keywords: list[str]) -> bool:
@@ -84,27 +76,18 @@ def score_job_keywords(title: str, extra_text: str = "") -> dict:
         and _matches(combined, KEYWORDS["location_foreign"])
     )
 
-    # Israel but not center/remote (Haifa, Beer Sheva, Jerusalem, ...) -- only
-    # a disqualifier when no center-specific/remote keyword is also mentioned.
-    # Deliberately gated on location_center_specific rather than "location" in
-    # matched: a bare "israel"/"מרכז" mention doesn't say WHICH city, so it
-    # shouldn't be enough to clear an explicit periphery-city mention.
-    periphery_conflict = (
-        not _matches(combined, KEYWORDS["location_center_specific"])
-        and _matches(combined, KEYWORDS["location_non_center_israel"])
-    )
+    # "Any job in Israel" is now in scope, so a non-center city (Haifa,
+    # Beer Sheva, Jerusalem, ...) is no longer a disqualifier -- kept in the
+    # return shape (always False) since main.py/test_relevant_jobs_audit.py
+    # still reference this key.
+    periphery_conflict = False
 
-    # bare "engineer" in the role list also matches non-software engineering
-    # disciplines (hardware/mechanical/electrical/...) -- a real disqualifier
+    # Informational only now (not a gate) -- still useful to know a title
+    # matched a hardware/mechanical/electrical discipline rather than
+    # software, even though it no longer disqualifies the job.
     non_software_conflict = _matches(combined, KEYWORDS["role_non_software"])
 
-    compatible = (
-        score >= COMPATIBILITY_THRESHOLD
-        and not senior_conflict
-        and not foreign_conflict
-        and not periphery_conflict
-        and not non_software_conflict
-    )
+    compatible = not senior_conflict and not foreign_conflict
 
     return {
         "score": score,

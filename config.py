@@ -553,28 +553,16 @@ KEYWORDS = {
         "ישראל", "תל אביב", "גוש דן", "מרכז", "רמת גן", "הרצליה", "פתח תקווה",
         "גבעתיים", "בני ברק", "ראשון לציון", "רעננה", "כפר סבא",
     ],
-    # Specific-enough signals to override location_non_center_israel below --
-    # unlike the bare "israel"/"מרכז" in the general location list above
-    # (which says "this company is in Israel" but not where), these actually
-    # place the role in the center or explicitly off-site, so they're trusted
-    # to clear a periphery-city mention in the same posting (e.g. a national
-    # company listing "Tel Aviv, Haifa, Beer Sheva" for the same requisition).
-    "location_center_specific": [
-        "tel aviv", "gush dan", "central israel", "center district",
-        "ramat gan", "herzliya", "petah tikva", "petach tikva", "raanana",
-        "ra'anana", "kfar saba", "givatayim", "bnei brak", "rishon lezion",
-        "rishon le zion", "remote",
-        "תל אביב", "גוש דן", "מרכז", "רמת גן", "הרצליה", "פתח תקווה",
-        "גבעתיים", "בני ברק", "ראשון לציון", "רעננה", "כפר סבא",
-        "מרחוק", "עבודה מהבית",
-    ],
     # Explicit signal that a posting is located somewhere other than Israel.
     # Not exhaustive -- just the countries/hubs global job boards actually
     # use in practice -- but it's a real disqualifier: if a job says
     # "Bangalore, India" it should never show up as compatible just because
     # role matched and no Israeli location happened to be mentioned too.
+    # Deliberately no bare "usa" -- it's a substring of "Jerusalem" (jer-USA-
+    # lem), which wrongly flagged real Israel postings as foreign; "united
+    # states"/"u.s." already cover the common spellings without that risk.
     "location_foreign": [
-        "united states", "usa", "u.s.", "canada", "mexico", "brazil",
+        "united states", "u.s.", "canada", "mexico", "brazil",
         "colombia", "argentina", "chile", "united kingdom", "ireland",
         "france", "germany", "netherlands", "belgium", "spain", "portugal",
         "italy", "switzerland", "austria", "sweden", "norway", "denmark",
@@ -612,24 +600,6 @@ KEYWORDS = {
         ", ca", ", tx", ", ma", ", wa", ", nc", ", ga", ", va", ", fl",
         ", nj", ", az", ", mn", ", nv", ", ut", ", ny", ", pa", ", il",
     ],
-    # Explicit signal that a posting is in Israel but NOT the center/Gush Dan
-    # area (or remote) the candidate wants -- a real commute-distance
-    # disqualifier, same treatment as location_foreign: only fires when no
-    # location_center_specific keyword is also present in the same posting.
-    "location_non_center_israel": [
-        "haifa", "krayot", "kiryat ata", "kiryat bialik", "kiryat yam",
-        "kiryat motzkin", "nesher", "acre", "akko", "nahariya", "karmiel",
-        "tiberias", "afula", "nazareth", "migdal haemek", "yokneam",
-        "zichron yaakov", "beer sheva", "beersheba", "be'er sheva", "eilat",
-        "dimona", "sderot", "kiryat gat", "ashdod", "ashkelon", "jerusalem",
-        "beit shemesh", "kiryat shmona", "safed", "tzfat", "northern israel",
-        "southern israel", "north district", "south district",
-        "חיפה", "קריות", "קריית אתא", "קריית ביאליק", "קריית ים",
-        "קריית מוצקין", "נשר", "עכו", "נהריה", "כרמיאל", "טבריה", "עפולה",
-        "נצרת", "מגדל העמק", "יקנעם", "זכרון יעקב", "באר שבע", "אילת",
-        "דימונה", "שדרות", "קריית גת", "אשדוד", "אשקלון", "ירושלים",
-        "בית שמש", "קריית שמונה", "צפת",
-    ],
     # Backstop disqualifier for non-software engineering disciplines that
     # can still slip past the role_ambiguous + role_software_qualifier gate
     # above (e.g. a title that happens to pair "engineer" with a qualifier
@@ -647,15 +617,11 @@ KEYWORDS = {
     ],
 }
 
-# Weights per category. role alone already clears the 75% bar (85%), since
-# most scraped titles don't mention location or level at all -- that info
-# often only lives on the full posting page, not the link text. Missing
-# location/level is treated as "unknown", not "no match", so it shouldn't
-# tank the score; location and level are bonuses on top for when they ARE
-# mentioned and match. An explicit senior/mid-level signal (level_senior)
-# still disqualifies the job outright, overriding the score.
+# Weights per category -- purely informational now (the score% shown in
+# the tracker), not a compatibility gate. Compatibility is just "not
+# senior_conflict and not foreign_conflict" (see matcher_keywords.py);
+# role/location no longer need to clear any threshold.
 WEIGHTS = {"role": 85, "level": 5, "location": 10}
-COMPATIBILITY_THRESHOLD = 75
 
 STORAGE_PATH = "data/seen_jobs.json"
 REPORTS_DIR = "reports"

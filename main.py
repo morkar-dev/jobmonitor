@@ -3,8 +3,8 @@ Job monitor entry point.
 
 First run per site: everything currently listed becomes the "baseline"
 (marked as seen so it won't be reported again as new), and baseline jobs
-that score >= 75% compatible are still printed/saved so you see today's
-relevant postings right away.
+that are compatible are still printed/saved so you see today's relevant
+postings right away.
 
 Every later run: only NEW postings (not in the stored baseline) are
 compatibility-checked and reported. New postings are added to the seen
@@ -169,7 +169,7 @@ def main():
 
     stage2_checked = sum(1 for r in all_rows if r["stage2_checked"])
     print(f"\n{'=' * 60}")
-    print(f"TOTAL evaluated: {len(all_rows)} | COMPATIBLE (>=75%): {len(compatible_rows)} "
+    print(f"TOTAL evaluated: {len(all_rows)} | COMPATIBLE: {len(compatible_rows)} "
           f"| stage-2 refined: {stage2_checked}/{MAX_STAGE2_FETCHES_PER_RUN} cap")
     print(f"{'=' * 60}")
     for r in compatible_rows:
