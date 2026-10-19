@@ -95,6 +95,6 @@ Check a box on GitHub once you've submitted your application for that job.
 
 ## 2026-10-12
 - [ ] **INFINIDAT** — Software Developer Engineer in Test (הרצליה) (95%) — [link](https://il.linkedin.com/jobs/view/software-developer-engineer-in-test-at-infinidat-4475688613?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply)
-- [ ] **abra** — Full Stack Developer (רעננה) (100%) — [link](https://il.linkedin.com/jobs/view/full-stack-developer-at-abra-4477249732?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply)
+- [x] **abra** — Full Stack Developer (רעננה) (100%) — [link](https://il.linkedin.com/jobs/view/full-stack-developer-at-abra-4477249732?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply)
 - [ ] **Amazon** — Software Embedded Engineer, Nitro team (תל אביב-יפו) (95%) — [link](https://il.linkedin.com/jobs/view/software-embedded-engineer-nitro-team-at-amazon-4455901294?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply)
 - [ ] **Blockaid** — Full-Stack Engineer (תל אביב-יפו) (95%) — [link](https://il.linkedin.com/jobs/view/full-stack-engineer-at-blockaid-4477297542?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply)
