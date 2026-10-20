@@ -375,7 +375,6 @@ SITES = [
 {"name": "Yotpo", "url": "https://www.yotpo.com/careers/"},
 {"name": "JFrog", "url": "https://jfrog.com/careers/", "engine": "greenhouse_api", "board_token": "jfrog"},
 {"name": "WalkMe", "url": "https://www.walkme.com/careers/"},
-{"name": "Armis", "url": "https://www.armis.com/careers/"},
 {"name": "Claroty", "url": "https://claroty.com/careers/"},
 {"name": "SentinelOne", "url": "https://www.sentinelone.com/careers/"},
 {"name": "Similarweb", "url": "https://www.similarweb.com/corp/careers/"},

@@ -29,7 +29,7 @@ from scraper import fetch_job_candidates
 # next batch of new sites.
 NEW_SITE_NAMES = [
     "Zafran", "Wix", "monday.com", "Wiz", "Snyk",
-    "Yotpo", "JFrog", "WalkMe", "Armis", "Claroty", "SentinelOne",
+    "Yotpo", "JFrog", "WalkMe", "Claroty", "SentinelOne",
     "Similarweb", "Kaltura", "Global-e", "Bringg", "Deep Instinct",
     "AI21 Labs", "Axonius", "Hunters", "Torq", "Pentera", "Explorium",
     "DoubleVerify", "Papaya Global", "Rapyd", "Bizzabo", "Trigo",
