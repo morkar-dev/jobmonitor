@@ -28,14 +28,22 @@ from config import SITES, REPORTS_DIR
 import storage
 import tracker
 from scraper import fetch_job_candidates, fetch_job_detail_text
+from matcher import score_job
 from matcher_keywords import score_job_keywords
 
 # Stage 1 scores a job on its title alone (cheap, from the listing page we
 # already scraped). Stage 2 only kicks in for jobs stage 1 marked
 # compatible: it fetches the actual posting page and re-scores against the
 # real body text, which often states an experience/location requirement
-# the title never mentioned. Both stages use the same keyword matcher --
-# no LLM involved anywhere in this pipeline.
+# the title never mentioned.
+#
+# Stage 1 always uses keyword matching, not the LLM -- it runs across
+# every single candidate on every site, so spending the Gemini free
+# tier's scarce daily quota there would exhaust it almost immediately and
+# leave nothing for stage 2. Stage 2 uses matcher.score_job (LLM-first,
+# keyword fallback -- see matcher.py) instead: a much smaller set, and a
+# higher-value place to spend a semantic check (catching a blog/marketing
+# page or an implicit seniority requirement the keyword list can't).
 MAX_STAGE2_FETCHES_PER_RUN = 60
 _stage2_fetch_count = 0
 
@@ -45,6 +53,7 @@ def evaluate_job(job: dict, browser) -> dict:
     global _stage2_fetch_count
 
     result = score_job_keywords(job["title"])
+    result["engine"] = "keywords"
     result.setdefault("stage2_checked", False)
     if not result["compatible"]:
         return result
@@ -59,14 +68,13 @@ def evaluate_job(job: dict, browser) -> dict:
         return result
 
     _stage2_fetch_count += 1
-    refined = score_job_keywords(job["title"], extra_text=detail_text)
+    refined = score_job(job["title"], extra_text=detail_text)
     refined["stage2_checked"] = True
     if result["compatible"] and not refined["compatible"]:
-        reason = "senior/experience" if refined.get("senior_conflict") else (
-            "foreign location" if refined.get("foreign_conflict") else (
-            "non-center Israel location" if refined.get("periphery_conflict") else (
-            "non-software role" if refined.get("non_software_conflict") else "score")))
-        print(f"    [stage2] demoted ({reason}) after reading full posting: {job['title'][:60]}")
+        reason = "non-job content" if refined.get("non_job_content") else (
+            "senior/experience" if refined.get("senior_conflict") else (
+            "foreign location" if refined.get("foreign_conflict") else "score"))
+        print(f"    [stage2/{refined['engine']}] demoted ({reason}) after reading full posting: {job['title'][:60]}")
     return refined
 
 
@@ -111,6 +119,7 @@ def process_site(site: dict, data: dict, browser) -> list[dict]:
             "compatible": result["compatible"],
             "matched_categories": ", ".join(result["matched"]),
             "stage2_checked": result["stage2_checked"],
+            "engine": result["engine"],
             "checked_at": datetime.now().isoformat(timespec="seconds"),
         })
 
@@ -125,7 +134,7 @@ def write_report(rows: list[dict]) -> str:
     ts = datetime.now().strftime("%Y%m%d_%H%M%S")
     path = os.path.join(REPORTS_DIR, f"jobs_{ts}.csv")
     fieldnames = ["site", "company", "run_type", "title", "url", "score", "compatible",
-                  "matched_categories", "stage2_checked", "checked_at"]
+                  "matched_categories", "stage2_checked", "engine", "checked_at"]
     with open(path, "w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
@@ -168,9 +177,13 @@ def main():
         return
 
     stage2_checked = sum(1 for r in all_rows if r["stage2_checked"])
+    llm_used = sum(1 for r in all_rows if r["engine"] == "llm")
     print(f"\n{'=' * 60}")
     print(f"TOTAL evaluated: {len(all_rows)} | COMPATIBLE: {len(compatible_rows)} "
           f"| stage-2 refined: {stage2_checked}/{MAX_STAGE2_FETCHES_PER_RUN} cap")
+    print(f"Stage-2 LLM calls that actually succeeded: {llm_used}/{stage2_checked} "
+          f"(rest fell back to keyword matching -- usually the Gemini free-tier "
+          f"daily quota, which can be as low as 20 req/day)")
     print(f"{'=' * 60}")
     for r in compatible_rows:
         print(f"[{r['site']}] ({r['score']}%) {r['title']}\n    {r['url']}")

@@ -1,6 +1,8 @@
 """
-Keyword-based matcher used for every job, both stages of the pipeline
-(see main.py) -- no LLM involved.
+Keyword-based matcher. Stage 1 (see main.py) always uses this directly --
+cheap, title-only, runs across every candidate on every site. Stage 2 goes
+through matcher.py instead, which tries the LLM (matcher_llm.py) first and
+falls back to this module when the LLM can't be used for that call.
 
 Relevance is deliberately broad: ANY job located in Israel counts,
 regardless of role/profession -- not just technical roles. role/level/

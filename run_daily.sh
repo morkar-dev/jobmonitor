@@ -14,5 +14,10 @@ set -e
 cd /Users/morkarniely/GitHub/JobMonitor
 PYTHON3=/Library/Frameworks/Python.framework/Versions/3.14/bin/python3
 
+# .env (gitignored, never committed) can hold `export GEMINI_API_KEY=...`
+# to re-enable the LLM matcher (matcher_llm.py/matcher.py) -- without it,
+# main.py still works fine, it just falls back to keyword-only matching.
+[ -f .env ] && source .env
+
 "$PYTHON3" main.py
 "$PYTHON3" jobradar_build.py
