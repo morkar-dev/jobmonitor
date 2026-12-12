@@ -162,6 +162,7 @@
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/895e792b-e683-4846-bb6f-5fa44b869b16",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/8b5c7ba7-b820-4b7d-9681-f493cced1c69",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/8c794dc6-8f17-4c1c-995a-3c80f0d731be",
+      "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/8e27a16c-f4f0-4d8d-873d-51784f0cd199",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/8e6d5b58-8017-46b6-8115-c9123f766a1f",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/8eb920b7-03bb-43c0-b9fd-a7f60b88dce0",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/8f136f84-25d5-4c9e-b1fd-3624abb8811b",
@@ -228,6 +229,7 @@
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/d20b006f-a617-44eb-9e51-5e6743a7af03",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/d57a156f-4d31-48f9-870f-7b5f9282dd6a",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/d75fc95e-1ea4-410a-8e71-bba6078d3247",
+      "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/d7f755fa-bd95-4512-9bd3-f70799eff073",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/d83170ca-5d31-4648-9651-500303c34d74",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/da0d56bd-a468-427a-a7d7-d585c6bea897",
       "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/dc416a02-62eb-4068-8223-c75af9ec7b2f",
@@ -319,7 +321,7 @@
       "https://www.hibob.com/resources/",
       "https://www.hibob.com/webinars/"
     ],
-    "last_checked": "2026-12-11T11:30:07.795637+00:00",
+    "last_checked": "2026-12-12T10:59:41.800177+00:00",
     "first_seen": "2026-08-05T19:43:54.219967+00:00"
   },
   "Essence Group": {
@@ -333,7 +335,7 @@
       "https://www.essencesmartcare.com/solutions/mpers-umbrella/",
       "https://www.essencesmartcare.com/solutions/vitalon/"
     ],
-    "last_checked": "2026-12-11T11:30:17.617796+00:00",
+    "last_checked": "2026-12-12T10:59:49.548791+00:00",
     "first_seen": "2026-08-05T19:44:33.529643+00:00"
   },
   "Silverfort": {
@@ -495,7 +497,7 @@
       "https://www.silverfort.com/why-silverfort",
       "https://www.silverfort.com/why-silverfort/#identity"
     ],
-    "last_checked": "2026-12-11T11:47:52.304782+00:00",
+    "last_checked": "2026-12-12T11:17:32.444463+00:00",
     "first_seen": "2026-08-05T19:50:26.458951+00:00"
   },
   "Intuit Israel": {
@@ -717,7 +719,7 @@
       "https://www.intuit.com/technology/",
       "https://youtu.be/Tp0hjWKzBKw"
     ],
-    "last_checked": "2026-12-11T11:30:51.365742+00:00",
+    "last_checked": "2026-12-12T11:00:20.402204+00:00",
     "first_seen": "2026-08-05T19:58:29.980808+00:00"
   },
   "Cadence": {
@@ -737,7 +739,7 @@
       "https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/company/careers/e-verify-participation-poster.pdf",
       "https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/company/careers/equal-employment-opportunity-policy.pdf"
     ],
-    "last_checked": "2026-12-11T11:30:55.912784+00:00",
+    "last_checked": "2026-12-12T11:00:24.398682+00:00",
     "first_seen": "2026-08-05T19:59:11.369527+00:00"
   },
   "Candex": {
@@ -757,7 +759,7 @@
       "https://www.candex.com/site/how-it-works/",
       "https://www.candex.com/site/ja/careers/"
     ],
-    "last_checked": "2026-12-11T11:31:01.761869+00:00",
+    "last_checked": "2026-12-12T11:00:29.343940+00:00",
     "first_seen": "2026-08-05T19:59:36.815156+00:00"
   },
   "Happly AI": {
@@ -23358,7 +23360,7 @@
       "https://www.linkedin.com/jobs/view/4491561245",
       "https://www.linkedin.com/jobs/view/4491566120"
     ],
-    "last_checked": "2026-12-11T11:34:50.007721+00:00",
+    "last_checked": "2026-12-12T11:00:33.081069+00:00",
     "first_seen": "2026-08-05T20:38:34.967076+00:00"
   },
   "80K (EightyK)": {
@@ -23458,6 +23460,7 @@
       "https://eightyk.co.il/companies/priority-software",
       "https://eightyk.co.il/companies/quantum-machines",
       "https://eightyk.co.il/companies/ribbon-communications",
+      "https://eightyk.co.il/companies/salt-security",
       "https://eightyk.co.il/companies/samsung-electronics",
       "https://eightyk.co.il/companies/solaredge-technologies",
       "https://eightyk.co.il/companies/tailor-brands",
@@ -23610,6 +23613,7 @@
       "https://nvidia.eightfold.ai/careers/job/893398120821",
       "https://ox.security/careers-position/co/ramat-gan/36.577/sales-development-representative-iberia-italy/all",
       "https://paypal.eightfold.ai/careers/job/274923178347",
+      "https://pentera.io/careers/co/israel/E7.678/sdr-dach/all/",
       "https://pentera.io/careers/co/israel/EE.47F/technical-support-tier-1/all/",
       "https://ptc.wd1.myworkdayjobs.com/PTC/job/Haifa-Israel/R-D-Intern_JR112600",
       "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/R-D-CREO-Intern_JR112570",
@@ -23619,8 +23623,12 @@
       "https://qualcomm.eightfold.ai/careers/job/446721349370",
       "https://qualcomm.eightfold.ai/careers/job/446721361544",
       "https://qualcomm.eightfold.ai/careers/job/446721956033",
+      "https://qualcomm.eightfold.ai/careers/job/446722609472",
+      "https://qualcomm.eightfold.ai/careers/job/446722609807",
+      "https://qualcomm.eightfold.ai/careers/job/446722622400",
       "https://quicklizard.com/careers/open-positions/co/israel/98.E67/sales-development-representative-sdr-usa/all/",
       "https://radcom.com/careers/co/israel/2D.E6C/accounts-payable-bookkeeper/all/",
+      "https://salt.security/job-board?gh_jid=5323330007",
       "https://search-careers.gm.com/en/jobs/jr-202623638/ai-researcher-av-internship-phd-student/",
       "https://team8.vc/career/bluespine/bluespine-junior-medical-fraud-anomaly/",
       "https://team8.vc/career/bluespine/bluespine-medical-fraud-anomaly/",
@@ -23777,7 +23785,7 @@
       "https://zenity.io/careers/tel-aviv-jaffa-tel-aviv-district-israel/junior-ai-red-team-researcher/C5.07D",
       "https://zesty.co/careers/co/tel-aviv/4C.378/business-development-representative/all/"
     ],
-    "last_checked": "2026-12-11T11:34:54.093373+00:00",
+    "last_checked": "2026-12-12T11:00:59.087611+00:00",
     "first_seen": "2026-08-05T20:42:27.078354+00:00"
   },
   "Malam Mertens": {
@@ -23863,7 +23871,7 @@
       "https://portal.hrcules.io/2920",
       "https://www.waze.com/he/live-map/directions/il/%D7%9E%D7%97%D7%95%D7%96-%D7%94%D7%9E%D7%A8%D7%9B%D7%96/%D7%A4%D7%AA/%D7%90%D7%91%D7%A9%D7%9C%D7%95%D7%9D-%D7%92%D7%99%D7%A1%D7%99%D7%9F-53?to=place.ChIJAeeczeM3HRURRVTnRTYYFGo"
     ],
-    "last_checked": "2026-12-11T11:35:02.451341+00:00",
+    "last_checked": "2026-12-12T11:01:05.931688+00:00",
     "first_seen": "2026-08-05T20:44:41.880472+00:00"
   },
   "Adam Total (Harel)": {
@@ -24011,7 +24019,7 @@
       "https://career.adamtotal.co.il/Jobs/JobDetails?token=NWk1WHJWZkVhOEFXdFROZnNleGR5a21kZllIaGd2WU5MUVJoaDROTFdOUHdhWm5BU1MrQUh2NlBjZUx0c3p0NUE4L1FlWGpCdno3cUJNRTJzNG1IY0E9PQ==&shr=&eid=",
       "https://career.adamtotal.co.il/Jobs/JobDetails?token=NWk1WHJWZkVhOEFXdFROZnNleGR5a21kZllIaGd2WU5MUVJoaDROTFdOUHkzMURSV0N5bmtRSzBqVTYybUJ6T1cvSHRBOW5CMUQyWnFtTHNDUitQMUE9PQ==&shr=&eid="
     ],
-    "last_checked": "2026-12-11T11:35:11.352649+00:00",
+    "last_checked": "2026-12-12T11:01:13.160106+00:00",
     "first_seen": "2026-08-05T20:46:29.733226+00:00"
   },
   "Phoenix (fnx)": {
@@ -24313,7 +24321,7 @@
       "https://www.xnes.co.il/trading/",
       "https://www.youtube.com/user/FNXinsurance"
     ],
-    "last_checked": "2026-12-11T11:35:16.265337+00:00",
+    "last_checked": "2026-12-12T11:01:18.139566+00:00",
     "first_seen": "2026-08-05T20:59:32.873401+00:00"
   },
   "Migdal": {
@@ -24454,7 +24462,7 @@
       "https://www.migdal.co.il/support/contact-us",
       "https://www.migdalholdings.co.il/"
     ],
-    "last_checked": "2026-12-11T11:35:36.015694+00:00",
+    "last_checked": "2026-12-12T11:01:36.622645+00:00",
     "first_seen": "2026-08-05T21:08:32.315674+00:00"
   },
   "Clal Insurance": {
@@ -24579,7 +24587,7 @@
       "https://www.clalbit.co.il/termsofaccess/",
       "https://www.clalbit.co.il/travelingisurance/"
     ],
-    "last_checked": "2026-12-11T11:35:41.333414+00:00",
+    "last_checked": "2026-12-12T11:01:41.941099+00:00",
     "first_seen": "2026-08-05T21:15:36.205587+00:00"
   },
   "555": {
@@ -24719,7 +24727,7 @@
       "https://careers.topmatch.co.il/Meitav/redmatch-apply/redmatch.apply.html?compPositionID=199583",
       "https://careers.topmatch.co.il/Meitav/redmatch-apply/redmatch.apply.html?compPositionID=199806"
     ],
-    "last_checked": "2026-12-11T11:35:47.822263+00:00",
+    "last_checked": "2026-12-12T11:01:47.451455+00:00",
     "first_seen": "2026-08-05T21:23:09.878035+00:00"
   },
   "Bank Hapoalim": {
@@ -24885,7 +24893,7 @@
       "https://www.poalimequity.com/en",
       "https://www.poalimtech.com/en"
     ],
-    "last_checked": "2026-12-11T11:36:14.445137+00:00",
+    "last_checked": "2026-12-12T11:02:14.062961+00:00",
     "first_seen": "2026-08-05T21:32:59.521801+00:00"
   },
   "More Invest": {
@@ -24918,7 +24926,7 @@
       "https://careers.topmatch.co.il/MoreInvest/redmatch-apply/redmatch.apply.html?compPositionID=199810",
       "https://www.topmatch.co.il"
     ],
-    "last_checked": "2026-12-11T11:36:19.383538+00:00",
+    "last_checked": "2026-12-12T11:02:17.857510+00:00",
     "first_seen": "2026-08-05T21:34:36.000865+00:00"
   },
   "Bank Leumi": {
@@ -25005,7 +25013,7 @@
       "https://www.leumi.co.il/minisite/open-account/",
       "https://www.leumi.co.il/minisite/our_service_convention/"
     ],
-    "last_checked": "2026-12-11T11:36:25.672896+00:00",
+    "last_checked": "2026-12-12T11:02:22.966391+00:00",
     "first_seen": "2026-08-05T21:39:26.923686+00:00"
   },
   "FIBI": {
@@ -25108,7 +25116,7 @@
       "https://www.fibi.co.il/wps/portal/FibiMenu/Marketing/Private/General/About/Investorrelations",
       "https://www.fibi.co.il/wps/portal/FibiMenu/Marketing/Private/General/ContactUs"
     ],
-    "last_checked": "2026-12-11T11:37:33.810303+00:00",
+    "last_checked": "2026-12-12T11:03:31.124317+00:00",
     "first_seen": "2026-08-05T21:45:47.348037+00:00"
   },
   "FIBI Mataf": {
@@ -25211,7 +25219,7 @@
       "https://www.fibi.co.il/wps/portal/FibiMenu/Marketing/Private/General/About/Investorrelations",
       "https://www.fibi.co.il/wps/portal/FibiMenu/Marketing/Private/General/ContactUs"
     ],
-    "last_checked": "2026-12-11T11:38:41.970928+00:00",
+    "last_checked": "2026-12-12T11:04:39.320625+00:00",
     "first_seen": "2026-08-05T21:52:02.527044+00:00"
   },
   "Mizrahi Tefahot": {
@@ -25316,7 +25324,7 @@
       "https://www.mizrahi-tefahot.co.il/senior-citizen/",
       "https://www.mizrahi-tefahot.co.il/sitemapmizrahi/"
     ],
-    "last_checked": "2026-12-11T11:38:48.971427+00:00",
+    "last_checked": "2026-12-12T11:04:44.979979+00:00",
     "first_seen": "2026-08-05T21:57:47.551640+00:00"
   },
   "Tel Aviv Hunter HRMS": {
@@ -25336,7 +25344,7 @@
       "https://telaviv-ext.hunterhrms.com/category?cid=45&jobId=2972",
       "https://telaviv-ext.hunterhrms.com/category?cid=45&jobId=3050"
     ],
-    "last_checked": "2026-12-11T11:38:51.108998+00:00",
+    "last_checked": "2026-12-12T11:04:46.743432+00:00",
     "first_seen": "2026-08-05T21:58:00.173507+00:00"
   },
   "TASMC (Ichilov)": {
@@ -25409,7 +25417,7 @@
       "https://www.tasmc.org.il/מצבים-רפואיים/",
       "https://www.youtube.com/user/tasmc1"
     ],
-    "last_checked": "2026-12-11T11:38:56.417884+00:00",
+    "last_checked": "2026-12-12T11:04:51.636848+00:00",
     "first_seen": "2026-08-05T22:01:55.764081+00:00"
   },
   "Ramat Gan Municipality": {
@@ -25605,7 +25613,7 @@
       "https://www.tikalk.com/career/#jobs",
       "https://www.tikalk.com/radar/"
     ],
-    "last_checked": "2026-12-11T11:39:23.295081+00:00",
+    "last_checked": "2026-12-12T11:05:18.435321+00:00",
     "first_seen": "2026-08-05T22:11:25.978606+00:00"
   },
   "Nvidia": {
@@ -25881,6 +25889,7 @@
       "https://jobs.nvidia.com/careers/job/893396408283",
       "https://jobs.nvidia.com/careers/job/893396409041",
       "https://jobs.nvidia.com/careers/job/893396414623",
+      "https://jobs.nvidia.com/careers/job/893396422329",
       "https://jobs.nvidia.com/careers/job/893396422703",
       "https://jobs.nvidia.com/careers/job/893396422707",
       "https://jobs.nvidia.com/careers/job/893396451419",
@@ -25983,6 +25992,7 @@
       "https://jobs.nvidia.com/careers/job/893397065028",
       "https://jobs.nvidia.com/careers/job/893397067286",
       "https://jobs.nvidia.com/careers/job/893397075553",
+      "https://jobs.nvidia.com/careers/job/893397075555",
       "https://jobs.nvidia.com/careers/job/893397075751",
       "https://jobs.nvidia.com/careers/job/893397075758",
       "https://jobs.nvidia.com/careers/job/893397075770",
@@ -26595,10 +26605,15 @@
       "https://jobs.nvidia.com/careers/job/893399232889",
       "https://jobs.nvidia.com/careers/job/893399232957",
       "https://jobs.nvidia.com/careers/job/893399232963",
+      "https://jobs.nvidia.com/careers/job/893399247954",
+      "https://jobs.nvidia.com/careers/job/893399248649",
+      "https://jobs.nvidia.com/careers/job/893399249264",
+      "https://jobs.nvidia.com/careers/job/893399249359",
+      "https://jobs.nvidia.com/careers/job/893399249371",
       "https://jobs.nvidia.com/careers/join",
       "https://www.nvidia.com/en-us/about-nvidia/company-policies/"
     ],
-    "last_checked": "2026-12-11T11:39:26.805884+00:00",
+    "last_checked": "2026-12-12T11:05:24.642270+00:00",
     "first_seen": "2026-08-05T22:13:15.631295+00:00"
   },
   "Microsoft": {
@@ -26676,7 +26691,7 @@
       "https://www.xbox.com/en-us/games/store/pc-game-pass/cfq7ttc0kgq8?icid=CNavAllPCGamePass",
       "https://www.xbox.com/en-us/games/store/xbox-game-pass-ultimate/cfq7ttc0khs0?icid=DSM_All_XboxGamePassUltimate"
     ],
-    "last_checked": "2026-12-11T11:39:53.397165+00:00",
+    "last_checked": "2026-12-12T11:05:51.241327+00:00",
     "first_seen": "2026-08-05T22:17:04.395940+00:00"
   },
   "SAP": {
@@ -27239,6 +27254,18 @@
       "https://jobs.sap.com/en/jobs/744000166632339/forward-deployed-ai-engineering-expert/",
       "https://jobs.sap.com/en/jobs/744000166632759/forward-deployed-ai-engineering-manager/",
       "https://jobs.sap.com/en/jobs/744000166633159/forward-deployed-ai-engineer/",
+      "https://jobs.sap.com/en/jobs/744000166706034/chief-domain-advisor-ai-advisory-agribusiness-life-sciences/",
+      "https://jobs.sap.com/en/jobs/744000166708209/expert-adoption-strategy-manager-ai-expertise/",
+      "https://jobs.sap.com/en/jobs/744000166711343/sap-ns2-senior-ai-btp-consultant/",
+      "https://jobs.sap.com/en/jobs/744000166723219/sap-senior-success-plan-manager-south/",
+      "https://jobs.sap.com/en/jobs/744000166723289/talent-discovery-recruiting-specialist/",
+      "https://jobs.sap.com/en/jobs/744000166736419/chief-domain-advisor-ai-advisory-eco-engineering-construction-and-operations/",
+      "https://jobs.sap.com/en/jobs/744000166739119/sap-ixp-intern-customer-engagement-advisory/",
+      "https://jobs.sap.com/en/jobs/744000166751459/solution-support-engineer-multiple-positions-available/",
+      "https://jobs.sap.com/en/jobs/744000166752359/it-architecture-senior-specialist-multiple-positions-available/",
+      "https://jobs.sap.com/en/jobs/744000166752999/it-technology-services-senior-specialist-multiple-positions-available/",
+      "https://jobs.sap.com/en/jobs/744000166781069/principal-machine-learning-engineer-supply-chain-management-autonomous-suite-palo-alto/",
+      "https://jobs.sap.com/en/jobs/744000166782079/senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto/",
       "https://jobs.sap.com/en/jobs/saved-jobs/",
       "https://jobs.sap.com/en/recruiting-scams-and-fraud/?locale=en_US",
       "https://jobs.sap.com/en/students-and-graduates/",
@@ -27282,7 +27309,7 @@
       "https://www.smartrecruiterscareers.com/",
       "https://www.walkme.com/careers/"
     ],
-    "last_checked": "2026-12-11T11:39:57.219023+00:00",
+    "last_checked": "2026-12-12T11:06:47.246932+00:00",
     "first_seen": "2026-08-05T22:20:12.341697+00:00"
   },
   "Palo Alto": {
@@ -27865,7 +27892,7 @@
       "https://www.paloaltonetworks.com/about-us/corporate-responsibility",
       "https://www.paloaltonetworks.com/legal-notices/trust-center"
     ],
-    "last_checked": "2026-12-11T11:40:03.180879+00:00",
+    "last_checked": "2026-12-12T11:06:55.674629+00:00",
     "first_seen": "2026-08-05T22:28:51.767897+00:00"
   },
   "Salesforce": {
@@ -27973,6 +28000,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Irvine/Commercial-Account-Executive--Employee-Service_JR287441",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Irvine/Engagement-Delivery-Leader---Public-Sector_JR355677",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Senior-Member-of-Technical-Staff---AI-Research--SMTS-_JR371465",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Software-Engineering-Architect_JR341229",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1",
@@ -28038,6 +28066,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Event-Program-Manager_JR369643",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Executive-Marketing-Director--Regrello_JR359609",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Experience-Design-Architect--Experience-Strategy---Studio_JR368968",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Field-CTO--Data-Governance-and-MDM--Data-Foundations_JR357121",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Forward-Deployed-Consultant---Senior-Consultant_JR360310",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Forward-Deployed-Engineer--All-Levels-_JR349466",
@@ -28069,8 +28098,10 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-AI-Solutions-Engineer---Salesforce-AI-Labs_JR364647",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Architect--AI-Labs_JR364779",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Data-Platform-Engineer_JR354027",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Design-Engineer--Experience-Strategy---Studio_JR368682",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Design-Engineer--Mobile--iOS-_JR359754-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Partner-Account-Manager_JR362475",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Product-Designer--Experience-Strategy---Studio_JR368684",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer---Data-Scientist--AI_JR357716",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer--Full-Stack--Observability-_JR353544",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer--Site-Reliability--Agentforce-Ops-_JR365759",
@@ -28098,6 +28129,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/SVP--Platform--Security-and-New-Products---Cloud-Success_JR361293-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/SVP--Product-Management---MuleSoft-Agent-Fabric---AI-Control-Plane_JR353560",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/SVP--Research---Insights---Experience---Design-Org_JR360043",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-AI-Design-Lead--Storytelling---Concepting_JR358678",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Agentic-Product-Manager---MeshMesh_JR366532",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Analyst--Manager--Marketing-Planning-and-Strategy_JR359820",
@@ -28330,6 +28362,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Small--Medium-and-Growth-Business---Account-Executive---Atlanta_JR364144",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Solution-Architect---Sr-Solution-Architect---Regulated-Industries_JR352048",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Atlanta/Sr-Software-Engineer--Platform-Orchestration---Slack_JR354521-1",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Remote/Data-Scientist-Architect--Security-Risk-Assurance-_JR368683",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Remote/Engagement-Delivery-Director_JR346225",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Remote/Qualified-Success-Architect---Global-SMB-Team_JR357072",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Remote/Senior-TPM---Global-Reliability_JR359232-2",
@@ -28481,6 +28514,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Strategic-Builder_JR362385-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Success-Guide---Informatica-Product-experience-mandatory_JR355392-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2026-Intern---Product-Manager_JR358528",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Technical-Architect---Agentforce-Revenue-Management_JR350992-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Technical-Architect---Analytics_JR356375",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Technical-Architect---Slack-Exp-mandatory_JR367012",
@@ -28564,6 +28598,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Performance-Engineer---Software-Engineering-SMTS_JR358291",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Performance-Engineer--MTS-SMTS-_JR312773",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Performance-Engineer-LMTS_JR312799",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Manager---Commerce-Platform--Hyderabad-_JR321301",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Security---Vulnerability-Response-Engineer_JR341675",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Security-Engineer_JR355204",
@@ -28668,6 +28703,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Regional-Sales-Director_JR366703",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Salesforce-Technical-Architect_JR369891",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Senior-Technical-Architect---Agentforce-Data-360_JR369235",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Senior-Technical-Consultant--Salesforce-Core-Industry-Clouds-_JR369927-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Solution-Architect--Salesforce-Exp-Mandatory-_JR369586",
@@ -28701,6 +28737,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Product-Manager--Customer-Success_JR353507",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Program---Project-Management--Senior-Lead_JR354514",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Program-Manager--Lead-to-Cash-PMO_JR352364",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Program-Manager--Research---Insights_JR371287",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Analyst--Partner-Operations_JR360321",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Director--Controllership---Operations_JR357789",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Senior-Manager--CSM-Onboarding---Enablement--Internal-Only-_JR351070-1",
@@ -29049,6 +29086,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Customer-Success-Manager---Netherlands_JR364573",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Customer-Success-Manager--Digital_JR360891",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR354494",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Director--Software-Engineering_JR371755",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Amsterdam_JR335755",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Financial-Services---Amsterdam_JR363608",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Healthcare---Life-sciences---Netherlands_JR355336",
@@ -29084,6 +29122,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Enterprise-Corporate-Sales-Account-Executive_JR342149-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Enterprise-Security-Senior-Analyst--Security-Partner_JR357259",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Informatica---MuleSoft-Enterprise-Account-Executive_JR347062",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Lead-Product-Designer_JR368719-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Partner-Sales-Manager---Retail_JR356207",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Portfolio-Delivery-Leader---Technology--Media-and-Telco--TMT-_JR370559",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Pre-Sales-Data-and-AI-Architect---Solution-Engineering--United-States-_JR333757",
@@ -29381,6 +29420,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Remote/Services-Sales-Solutions-People-Manager---Director---PubSec_JR357269",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Human-Centered-Change-Senior-Manager--Public-Sector_JR352952",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Product-Release-Marketing-Manager_JR363905",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Product-Security-Lead_JR366752-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Senior-Manager--Global-Consulting-Partners---Partner-Account-Manager_JR363432",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Solution-Architect---Senior-Solution-Architect---PubSec---SLED-NGO_JR354232",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Sr-Agentic-Developer_JR359263",
@@ -29394,6 +29434,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/GovCloud-Distributed-Systems-Software-Engineer_JR358776",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Lead--Engineering-Operations_JR365139",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff---Machine-Learning---Agent-Security-Engineering_JR358244",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Platform-Software-Engineering-MTS_JR353391",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Principal-Software-Engineer----PMTS_JR363531",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Product-Security-Lead_JR362195",
@@ -29440,11 +29481,13 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Lead--Workforce-Intelligence_JR346775",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Lead-Employee-Success-People-Consultant_JR356574-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Lead-Product-Designer--LMTS_JR350894",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Lead-UX-Engineer--Design-Systems_JR370537-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Manager--Social-Content---Influence-Strategy_JR362056",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Partner-Marketing-Senior-Manager_JR366003",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Management-Specialist_JR362469-1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Manager--Enterprise-AI---Portfolio-Management-Platforms_JR354037",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Marketing-IT-Service-Director_JR352982",
+      "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Marketing-Manager--Agent-Exchange_JR369358",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Marketing-Sr-Lead--Content-Strategy_JR339258",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Marketing-Sr-Lead_JR358683",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Strategy-Senior-Lead_JR362139",
@@ -29471,7 +29514,7 @@
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington-DC---Remote/Senior-Experience-Architect_JR356006",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington-DC---Remote/Specialist-Enterprise-Account-Executive---Tribal-Nations---Gaming--Tableau-_JR362853"
     ],
-    "last_checked": "2026-12-11T11:40:07.147104+00:00",
+    "last_checked": "2026-12-12T11:07:00.034968+00:00",
     "first_seen": "2026-08-05T22:30:23.061545+00:00"
   },
   "Cyberark Software": {
@@ -29852,7 +29895,7 @@
       "https://www.paloaltonetworks.com/about-us/corporate-responsibility",
       "https://www.paloaltonetworks.com/legal-notices/trust-center"
     ],
-    "last_checked": "2026-12-11T11:40:12.995304+00:00",
+    "last_checked": "2026-12-12T11:07:06.114320+00:00",
     "first_seen": "2026-08-05T22:39:06.575105+00:00"
   },
   "Panaya": {
@@ -29928,7 +29971,7 @@
       "https://www.panaya.com/vertical-page/pharma/",
       "https://www.panaya.com/workday-testing/"
     ],
-    "last_checked": "2026-12-11T11:40:16.883684+00:00",
+    "last_checked": "2026-12-12T11:07:10.367175+00:00",
     "first_seen": "2026-08-05T22:41:49.127037+00:00"
   },
   "Autodesk Israel": {
@@ -30586,7 +30629,7 @@
       "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/Virginia-USA---Remote/Product-Support-Representative_26WD101509",
       "https://flows.beamery.com/autodesk/tc-signup"
     ],
-    "last_checked": "2026-12-11T11:40:21.689141+00:00",
+    "last_checked": "2026-12-12T11:08:18.526548+00:00",
     "first_seen": "2026-08-05T22:43:46.364538+00:00"
   },
   "Cyera": {
@@ -30692,7 +30735,7 @@
       "https://www.cyera.com/solutions/securely-enable-ai",
       "https://www.cyera.com/watchtower"
     ],
-    "last_checked": "2026-12-11T11:40:48.314448+00:00",
+    "last_checked": "2026-12-12T11:08:45.179484+00:00",
     "first_seen": "2026-08-05T22:48:29.595190+00:00"
   },
   "AppsFlyer": {
@@ -30885,7 +30928,7 @@
       "https://www.appsflyer.com/trust/",
       "https://www.appsflyer.com/use-cases/"
     ],
-    "last_checked": "2026-12-11T11:40:52.753481+00:00",
+    "last_checked": "2026-12-12T11:08:49.959730+00:00",
     "first_seen": "2026-08-05T22:56:37.480589+00:00"
   },
   "Overwolf ": {
@@ -30936,7 +30979,7 @@
       "https://www.tebex.io/",
       "https://www.tebex.io/game-studios"
     ],
-    "last_checked": "2026-12-11T11:40:56.865215+00:00",
+    "last_checked": "2026-12-12T11:08:53.086299+00:00",
     "first_seen": "2026-08-05T22:59:08.230171+00:00"
   },
   "Rubrik": {
@@ -31433,9 +31476,10 @@
       "https://www.rubrik.com/company/careers/departments/job.8441908?gh_jid=8441908",
       "https://www.rubrik.com/company/careers/departments/job.8445876?gh_jid=8445876",
       "https://www.rubrik.com/company/careers/departments/job.8463864?gh_jid=8463864",
-      "https://www.rubrik.com/company/careers/departments/job.8467698?gh_jid=8467698"
+      "https://www.rubrik.com/company/careers/departments/job.8467698?gh_jid=8467698",
+      "https://www.rubrik.com/company/careers/departments/job.8477173?gh_jid=8477173"
     ],
-    "last_checked": "2026-12-11T11:40:57.063990+00:00",
+    "last_checked": "2026-12-12T11:08:53.166043+00:00",
     "first_seen": "2026-08-05T23:06:50.603888+00:00"
   },
   "WSC Sports": {
@@ -31460,7 +31504,7 @@
       "https://www.instagram.com/p/DPdqFkcCAB3/",
       "https://www.instagram.com/p/DQWxq3zDjuE/"
     ],
-    "last_checked": "2026-12-11T11:41:02.185424+00:00",
+    "last_checked": "2026-12-12T11:08:57.445612+00:00",
     "first_seen": "2026-08-05T23:07:43.082916+00:00"
   },
   "Taboola": {
@@ -31537,7 +31581,7 @@
       "https://www.taboola.com/taboola-updates/create-ads-effortlessly/",
       "https://www.taboola.com/teams/"
     ],
-    "last_checked": "2026-12-11T11:41:08.661633+00:00",
+    "last_checked": "2026-12-12T11:09:03.373812+00:00",
     "first_seen": "2026-08-05T23:11:06.959906+00:00"
   },
   "Natural Intelligence": {
@@ -31560,7 +31604,7 @@
       "https://www.naturalint.com/jobs/co/tel-aviv/DE.275/product-operations-manager/all",
       "https://www.naturalint.com/people-and-culture/dni/"
     ],
-    "last_checked": "2026-12-11T11:41:13.325533+00:00",
+    "last_checked": "2026-12-12T11:09:07.579323+00:00",
     "first_seen": "2026-08-05T23:11:42.943616+00:00"
   },
   "Google Israel": {
@@ -31586,7 +31630,7 @@
       "https://www.google.com/about/careers/applications/jobs/students",
       "https://www.google.com/about/careers/applications/jobs/teams"
     ],
-    "last_checked": "2026-12-11T11:41:17.060342+00:00",
+    "last_checked": "2026-12-12T11:09:11.184669+00:00",
     "first_seen": "2026-08-05T23:13:07.750015+00:00"
   },
   "ServiceNow": {
@@ -31705,7 +31749,7 @@
       "https://talent.servicenow.com/flows/cs-talent-community",
       "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/public-document/servicenow-business-continuity-faq.pdf"
     ],
-    "last_checked": "2026-12-11T11:41:21.848844+00:00",
+    "last_checked": "2026-12-12T11:09:15.471085+00:00",
     "first_seen": "2026-08-05T23:15:02.917655+00:00"
   },
   "Meta": {
@@ -31772,7 +31816,7 @@
       "https://www.metacareers.com/teams/technology/research-and-data/",
       "https://www.metacareers.com/teams/technology/software-engineering/"
     ],
-    "last_checked": "2026-12-11T11:41:25.944158+00:00",
+    "last_checked": "2026-12-12T11:09:19.651248+00:00",
     "first_seen": "2026-08-05T23:17:27.179844+00:00"
   },
   "Thales Cyber Security Products-Imperva": {
@@ -31845,6 +31889,7 @@
       "https://careers.thalesgroup.com/global/en/job/R0302535/Ingénieur-Centrales-Inertielles-F-H",
       "https://careers.thalesgroup.com/global/en/job/R0302892/Senior-Consultant-Cloud-H-F",
       "https://careers.thalesgroup.com/global/en/job/R0303798/Ingénieur-CloudOps-confirmé-H-F",
+      "https://careers.thalesgroup.com/global/en/job/R0303865/Configuration-manager-M-BOM",
       "https://careers.thalesgroup.com/global/en/job/R0303967/Entreprise-Architect-Fiance-et-HR-F-H",
       "https://careers.thalesgroup.com/global/en/job/R0304793/RF-Hardware-Development-Engineer",
       "https://careers.thalesgroup.com/global/en/job/R0305169/Devops-Architecte-GCP",
@@ -31907,13 +31952,14 @@
       "https://careers.thalesgroup.com/global/en/united-kingdom-careers",
       "https://thales.career.softgarden.de/en/"
     ],
-    "last_checked": "2026-12-11T11:41:52.853377+00:00",
+    "last_checked": "2026-12-12T11:09:50.546194+00:00",
     "first_seen": "2026-08-05T23:20:47.159590+00:00"
   },
   "Amazon Israel": {
     "seen_urls": [
       "https://advertising.amazon.com/careers?utm_source=amazon_jobs&utm_medium=footer&utm_campaign=evergreen_homepage",
       "https://atoz.amazon.work/en-us/jobs/locations/israel/tel-aviv?sourceUrl=atoz.amazon#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Flocations%2Fisrael%2Ftel-aviv",
+      "https://atoz.amazon.work/en-us/jobs/locations/israel/tel-aviv?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D03325870086668741898004537128818264421%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1797073793#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Flocations%2Fisrael%2Ftel-aviv",
       "https://atoz.amazon.work/en-us/jobs/locations/israel/tel-aviv?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D11551887103145354615117815303075213160%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1796989316#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Flocations%2Fisrael%2Ftel-aviv",
       "https://atoz.amazon.work/en-us/jobs/locations/israel/tel-aviv?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D26107708345993199936252240182148317139%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1796641998#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Flocations%2Fisrael%2Ftel-aviv",
       "https://atoz.amazon.work/en-us/jobs/locations/israel/tel-aviv?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D64834727489072929331956098395837745362%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1796903701#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Flocations%2Fisrael%2Ftel-aviv",
@@ -31953,6 +31999,7 @@
       "https://www.amazon.jobs/en-us/jobs/job/10503596",
       "https://www.amazon.jobs/en-us/jobs/job/10513749",
       "https://www.amazon.jobs/en-us/jobs/job/10568496",
+      "https://www.amazon.jobs/en-us/jobs/job/10568498",
       "https://www.amazon.jobs/en-us/jobs/job/10586201",
       "https://www.amazon.jobs/en-us/jobs/job/10596368",
       "https://www.amazon.jobs/en-us/jobs/job/10607880",
@@ -31965,6 +32012,7 @@
       "https://www.amazon.jobs/en-us/jobs/job/10621842",
       "https://www.amazon.jobs/en-us/jobs/job/10622283",
       "https://www.amazon.jobs/en-us/jobs/job/10624307",
+      "https://www.amazon.jobs/en-us/jobs/job/10624315",
       "https://www.amazon.jobs/en-us/jobs/job/10624572",
       "https://www.amazon.jobs/en/",
       "https://www.amazon.jobs/en/job_categories",
@@ -32187,7 +32235,7 @@
       "https://www.amazon.jobs/translation-disclaimer",
       "https://www.amazon.science/?utm_source=amazon_jobs&utm_medium=footer&utm_campaign=evergreen_homepage"
     ],
-    "last_checked": "2026-12-11T11:41:58.362311+00:00",
+    "last_checked": "2026-12-12T11:09:59.357816+00:00",
     "first_seen": "2026-08-05T23:23:24.584538+00:00"
   },
   "Akamai Technologies": {
@@ -32283,7 +32331,7 @@
       "https://www.lsports.eu/table-tennis-data-api/",
       "https://www.lsports.eu/zh/careers"
     ],
-    "last_checked": "2026-12-11T11:42:04.597154+00:00",
+    "last_checked": "2026-12-12T11:10:03.164466+00:00",
     "first_seen": "2026-08-05T23:26:30.840560+00:00"
   },
   "Apple Israel": {
@@ -32513,12 +32561,12 @@
       "https://www.apple.com/il/macbook-pro/",
       "https://www.apple.com/il/watch/"
     ],
-    "last_checked": "2026-12-11T11:42:08.152980+00:00",
+    "last_checked": "2026-12-12T11:10:06.311102+00:00",
     "first_seen": "2026-08-05T23:30:52.176376+00:00"
   },
   "mavens by Zynga": {
     "seen_urls": [],
-    "last_checked": "2026-12-11T11:42:08.309532+00:00",
+    "last_checked": "2026-12-12T11:10:06.456984+00:00",
     "first_seen": "2026-08-05T23:30:52.405917+00:00"
   },
   "Semperis": {
@@ -32637,7 +32685,7 @@
       "https://www.semperis.com/the-state-of-identity-security-in-the-ai-era/",
       "https://www.semperis.com/videos/"
     ],
-    "last_checked": "2026-12-11T11:42:12.502390+00:00",
+    "last_checked": "2026-12-12T11:10:10.453551+00:00",
     "first_seen": "2026-08-05T23:36:01.118945+00:00"
   },
   "Intel": {
@@ -32738,6 +32786,8 @@
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-CPU-RTL-Design-Engineer_JR0284622",
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-CPU-RTL-Design-Engineer_JR0286459",
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-IP-Design-Verification-Engineer_JR0289882",
+      "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0288996",
+      "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0289870",
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Out-of-Order-CPU-Architect_JR0282126",
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Virginia-Fairfax/Foundry-Solutions-Architect---IGT_JR0284819",
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Washington-DC/Foundry-Solutions-Business-Development_JR0285437",
@@ -32747,7 +32797,7 @@
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-Canada/Sales-Application-Engineer_JR0287277-1",
       "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-US/Business-Analyst_JR0284479"
     ],
-    "last_checked": "2026-12-11T11:42:17.358223+00:00",
+    "last_checked": "2026-12-12T11:10:14.887329+00:00",
     "first_seen": "2026-08-05T23:37:41.513445+00:00"
   },
   "Remitly Israel": {
@@ -33055,6 +33105,7 @@
       "https://careers.remitly.com/job/24293216/workplace-and-it-coordinator/",
       "https://careers.remitly.com/job/24293218/software-development-engineer-ii/",
       "https://careers.remitly.com/job/24297188/executive-business-partner/",
+      "https://careers.remitly.com/job/24302070/mlro-and-deputy-chief-compliance-officer/",
       "https://careers.remitly.com/job/24302070/mlro/",
       "https://careers.remitly.com/job/24304492/compliance-analyst-star-operations/",
       "https://careers.remitly.com/life-at-remitly/",
@@ -33066,7 +33117,7 @@
       "https://www.remitly.com/us/en/home/referral-offer-program",
       "https://www.remitly.com/us/en/philippines/pricing"
     ],
-    "last_checked": "2026-12-11T11:42:20.464029+00:00",
+    "last_checked": "2026-12-12T11:10:56.742825+00:00",
     "first_seen": "2026-08-05T23:39:08.339914+00:00"
   },
   "Lemonade": {
@@ -33115,7 +33166,7 @@
       "https://www.lemonade.com/renters/explained/what-is-renters-insurance-and-whats-covered/",
       "https://www.lemonade.com/renters/explained/what-is-renters-insurance/"
     ],
-    "last_checked": "2026-12-11T11:51:07.942200+00:00",
+    "last_checked": "2026-12-12T11:21:48.399652+00:00",
     "first_seen": "2026-08-05T23:39:41.994438+00:00"
   },
   "Innovid": {
@@ -33145,7 +33196,7 @@
       "https://job-boards.greenhouse.io/innovid/jobs/8816460002",
       "https://my.greenhouse.io/users/sign_in?job_board=innovid&source=job_alert_board"
     ],
-    "last_checked": "2026-12-11T11:42:28.753207+00:00",
+    "last_checked": "2026-12-12T11:11:05.266760+00:00",
     "first_seen": "2026-08-05T23:41:02.122647+00:00"
   },
   "Aidoc": {
@@ -33270,7 +33321,7 @@
       "https://www.linkedin.com/legal/privacy-policy",
       "https://www.recruitics.com/privacy-policy"
     ],
-    "last_checked": "2026-12-11T11:52:46.128058+00:00",
+    "last_checked": "2026-12-12T11:23:59.192432+00:00",
     "first_seen": "2026-08-05T23:46:32.151231+00:00"
   },
   "BigID": {
@@ -33379,7 +33430,7 @@
       "https://www.glassdoor.com/Reviews/Employee-Review-BigID-E2090328-RVW99309664.htm",
       "https://www.youtube.com/@bigidnext/videos"
     ],
-    "last_checked": "2026-12-11T11:42:59.761608+00:00",
+    "last_checked": "2026-12-12T11:12:16.865089+00:00",
     "first_seen": "2026-08-05T23:52:05.531701+00:00"
   },
   "eToro": {
@@ -33557,7 +33608,7 @@
       "https://www.etoropartners.com/",
       "https://www.theocc.com/getmedia/a151a9ae-d784-4a15-bdeb-23a029f50b70/riskstoc.pdf"
     ],
-    "last_checked": "2026-12-11T11:43:03.929450+00:00",
+    "last_checked": "2026-12-12T11:12:21.553238+00:00",
     "first_seen": "2026-08-05T23:59:07.852992+00:00"
   },
   "Varonis Systems ": {
@@ -33777,7 +33828,7 @@
       "https://app.jobvite.com/CompanyJobs/Job.aspx?j=ozgdAfwm&l=CFtKVfwx",
       "https://app.jobvite.com/CompanyJobs/Job.aspx?j=ozruAfwO&l=C2rJWfwS"
     ],
-    "last_checked": "2026-12-11T11:43:04.396086+00:00",
+    "last_checked": "2026-12-12T11:12:21.778526+00:00",
     "first_seen": "2026-08-06T00:04:40.694250+00:00"
   },
   "Riskified": {
@@ -33842,7 +33893,7 @@
       "https://youtu.be/LJg_RBUvxXw",
       "https://youtu.be/PFfrulNd5os"
     ],
-    "last_checked": "2026-12-11T11:43:31.010360+00:00",
+    "last_checked": "2026-12-12T11:12:27.521451+00:00",
     "first_seen": "2026-08-06T00:08:06.399407+00:00"
   },
   "NICE": {
@@ -34641,7 +34692,7 @@
       "https://www.niceactimize.com/",
       "https://www.nicepublicsafety.com/"
     ],
-    "last_checked": "2026-12-11T11:43:34.641096+00:00",
+    "last_checked": "2026-12-12T11:12:31.446974+00:00",
     "first_seen": "2026-08-06T00:37:05.057501+00:00"
   },
   "Verint": {
@@ -34773,7 +34824,7 @@
       "https://fa-epcb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4379",
       "https://fa-epcb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4385"
     ],
-    "last_checked": "2026-12-11T11:43:35.654937+00:00",
+    "last_checked": "2026-12-12T11:12:32.099365+00:00",
     "first_seen": "2026-08-06T00:40:51.705047+00:00"
   },
   "Orca Security ": {
@@ -34897,7 +34948,7 @@
       "https://www.forbes.com/lists/americas-best-startup-employers/?sh=86e65fa2ad72",
       "https://www.glassdoor.com/Overview/Working-at-Orca-Security-EI_IE4711715.11,24.htm"
     ],
-    "last_checked": "2026-12-11T11:43:45.620487+00:00",
+    "last_checked": "2026-12-12T11:12:58.831221+00:00",
     "first_seen": "2026-08-06T00:46:29.809260+00:00"
   },
   "Pluri Biotech ": {
@@ -35094,7 +35145,7 @@
       "ms-windows-store://pdp/?ProductId=9WZDNCRFJ4Q7&mode=mini&cid=guest_nav_upsell&trk=guest_homepage-basic_guest_nav_menu_windows",
       "ms-windows-store://pdp/?ProductId=9WZDNCRFJ4Q7&mode=mini&cid=guest_nav_upsell&trk=organization_guest_guest_nav_menu_windows"
     ],
-    "last_checked": "2026-12-11T11:43:47.881707+00:00",
+    "last_checked": "2026-12-12T11:13:25.455824+00:00",
     "first_seen": "2026-08-06T00:49:34.692110+00:00"
   },
   "Coralogix": {
@@ -35124,6 +35175,7 @@
       "https://coralogix.com/careers/co/boston-ma/7C.37F/vp-information-systems/all/",
       "https://coralogix.com/careers/co/boston-ma/7E.47C/customer-success-manager/all/",
       "https://coralogix.com/careers/co/boston-ma/86.474-CE.30D/solution-engineer-latam/all/",
+      "https://coralogix.com/careers/co/boston-ma/87.67D/sales-operations-analyst---data-strategy/all/",
       "https://coralogix.com/careers/co/boston-ma/90.075-CE.30D/solution-engineer-fedramp/all/",
       "https://coralogix.com/careers/co/boston-ma/94.47B/team-lead-technical-account-manager-boston/all/",
       "https://coralogix.com/careers/co/boston-ma/95.470/senior-fedramp-compliance-manager/all/",
@@ -35179,11 +35231,13 @@
       "https://coralogix.com/careers/co/london-uk/40.373/business-development-representative-dach/all/",
       "https://coralogix.com/careers/co/london-uk/64.558/technical-account-manager-uk/all/",
       "https://coralogix.com/careers/co/london-uk/64.558/technical-account-manager/all/",
+      "https://coralogix.com/careers/co/london-uk/68.67C/global-sales-enablement-manager/all/",
       "https://coralogix.com/careers/co/london-uk/88.574/enterprise-account-manager/all/",
       "https://coralogix.com/careers/co/london-uk/8D.C6A/technical-account-manager/all/",
       "https://coralogix.com/careers/co/london-uk/9C.F67/product-reliability-engineer-apm/all/",
       "https://coralogix.com/careers/co/london-uk/B1.672/director-alliances--channel-sales-emea/all/",
       "https://coralogix.com/careers/co/london-uk/C2.376/strategic-events-associate-emea/all/",
+      "https://coralogix.com/careers/co/london-uk/D7.675/sales-operations-analyst-order-management/all/",
       "https://coralogix.com/careers/co/london-uk/E6.866/solution-engineer-pre-sales/all/",
       "https://coralogix.com/careers/co/los-angeles-ca/4D.07A-6C.501/solution-engineer-san-francisco/all/",
       "https://coralogix.com/careers/co/los-angeles-ca/86.474-6C.501/solution-engineer-latam/all/",
@@ -35354,7 +35408,7 @@
       "https://www.comeet.com/jobs/coralogix/06.004/senior-technical-account-manager--bay-area/40.67C",
       "https://www.skynettechnologies.com/report-accessibility-problem"
     ],
-    "last_checked": "2026-12-11T11:43:50.986073+00:00",
+    "last_checked": "2026-12-12T11:13:27.858579+00:00",
     "first_seen": "2026-08-06T00:56:47.185022+00:00"
   },
   "Optibus": {
@@ -35366,7 +35420,9 @@
       "https://optibus.com/company/academy-program/",
       "https://optibus.com/company/careers/",
       "https://optibus.com/company/careers/jobs/?new_lang=en",
+      "https://optibus.com/company/careers/jobs/co/austin-texas/78.671/account-manager-atx/all",
       "https://optibus.com/company/careers/jobs/co/brazil/9C.47E/regional-director-brazil/all",
+      "https://optibus.com/company/careers/jobs/co/eastern-united-states/78.670/account-manager-nyc/all",
       "https://optibus.com/company/careers/jobs/co/eastern-united-states/7B.46F/regional-director-east-coast/all",
       "https://optibus.com/company/careers/jobs/co/germany/43.E6E/team-lead-full-stack/all",
       "https://optibus.com/company/careers/jobs/co/germany/D3.679/director-of-engineering/all",
@@ -35418,7 +35474,7 @@
       "https://optibus.com/solutions/shuttles/",
       "https://vee.co.il/pricing/"
     ],
-    "last_checked": "2026-12-11T11:43:56.536590+00:00",
+    "last_checked": "2026-12-12T11:13:43.171939+00:00",
     "first_seen": "2026-08-06T00:59:46.135606+00:00"
   },
   "Glassbox ": {
@@ -35472,7 +35528,7 @@
       "https://www.glassbox.com/why-glassbox/reviews/",
       "https://www.glassbox.com/why-glassbox/services-and-customer-success/"
     ],
-    "last_checked": "2026-12-11T11:44:04.576065+00:00",
+    "last_checked": "2026-12-12T11:13:50.066261+00:00",
     "first_seen": "2026-08-06T01:03:11.946502+00:00"
   },
   "Digital Turbine": {
@@ -35546,7 +35602,7 @@
       "https://digitalturbine.wd501.myworkdayjobs.com/en-US/Digital_Turbine_External_Careers/job/United-States---New-York/Senior-Machine-Learning-Engineer_JR101030",
       "https://digitalturbine.wd501.myworkdayjobs.com/en-US/Digital_Turbine_External_Careers/job/United-States---New-York/Vertical-Sales-Director_JR100812"
     ],
-    "last_checked": "2026-12-11T11:44:08.837943+00:00",
+    "last_checked": "2026-12-12T11:13:54.133642+00:00",
     "first_seen": "2026-08-06T01:04:47.210883+00:00"
   },
   "OPTIMOVE": {
@@ -35654,7 +35710,7 @@
       "https://www.optimove.com/the-positionless-marketing-book",
       "https://www.spotify.com/uk/legal/privacy-policy/"
     ],
-    "last_checked": "2026-12-11T11:44:12.404547+00:00",
+    "last_checked": "2026-12-12T11:13:57.734314+00:00",
     "first_seen": "2026-08-06T01:08:45.134640+00:00"
   },
   "Check Point Software Technologies ": {
@@ -35872,7 +35928,7 @@
       "https://www.checkpoint.com/trust-point/",
       "https://www.checkpoint.com/tw/"
     ],
-    "last_checked": "2026-12-11T11:44:16.595402+00:00",
+    "last_checked": "2026-12-12T11:14:01.989662+00:00",
     "first_seen": "2026-08-06T01:18:15.920763+00:00"
   },
   "AERONAUTICS": {
@@ -35909,7 +35965,7 @@
       "https://wa.me/?text=https%3A%2F%2Fcareer.aeronautics-sys.com%2Fopen-positions%2FED.070",
       "https://www.tyco.co.il"
     ],
-    "last_checked": "2026-12-11T11:44:21.303304+00:00",
+    "last_checked": "2026-12-12T11:14:06.838062+00:00",
     "first_seen": "2026-08-06T01:20:02.063537+00:00"
   },
   "Priority Software": {
@@ -36093,7 +36149,7 @@
       "https://xpert-pro.priority-software.com/",
       "https://xpert-pro.priority-software.com/market"
     ],
-    "last_checked": "2026-12-11T11:44:25.739643+00:00",
+    "last_checked": "2026-12-12T11:14:10.946014+00:00",
     "first_seen": "2026-08-06T01:28:49.600739+00:00"
   },
   "Guesty": {
@@ -36340,7 +36396,7 @@
       "https://www.tiktok.com/legal/privacy-policy?lang=en",
       "https://www/guesty.com/"
     ],
-    "last_checked": "2026-12-11T11:44:52.449266+00:00",
+    "last_checked": "2026-12-12T11:14:37.631720+00:00",
     "first_seen": "2026-08-06T01:36:54.529021+00:00"
   },
   "משרות ממשלתיות ללא מכרז": {
@@ -37127,7 +37183,7 @@
       "https://www.gov.il/he/services",
       "https://www.gov.il/he/sitemap"
     ],
-    "last_checked": "2026-12-11T11:46:00.608934+00:00",
+    "last_checked": "2026-12-12T11:15:45.808316+00:00",
     "first_seen": "2026-08-06T01:39:47.291878+00:00"
   },
   "מכבי": {
@@ -37160,7 +37216,7 @@
       "https://www.maccabi4u.co.il/careers/working-in-maccabi/",
       "https://www.maccabi4u.co.il/careers/הזדמנויות-קריירה-במכבי-פארם/"
     ],
-    "last_checked": "2026-12-11T11:46:07.041017+00:00",
+    "last_checked": "2026-12-12T11:15:51.291854+00:00",
     "first_seen": "2026-08-06T01:41:09.194337+00:00"
   },
   "כללית": {
@@ -37983,7 +38039,7 @@
       "https://www.clalit.co.il/he/info/career/Pages/default.aspx",
       "https://www.topmatch.co.il"
     ],
-    "last_checked": "2026-12-11T11:46:19.200560+00:00",
+    "last_checked": "2026-12-12T11:15:55.976845+00:00",
     "first_seen": "2026-08-06T02:19:35.409679+00:00"
   },
   "לאומית": {
@@ -38143,7 +38199,7 @@
       "https://www.leumit.co.il/womensemergencyhealthcenterssearch/",
       "https://www.leumit.co.il/young-adults/"
     ],
-    "last_checked": "2026-12-11T11:46:25.325769+00:00",
+    "last_checked": "2026-12-12T11:16:00.720222+00:00",
     "first_seen": "2026-08-06T02:27:56.034402+00:00"
   },
   "מאוחרת": {
@@ -38215,7 +38271,7 @@
       "https://www.meuhedet.co.il/ריפוי-בעיסוק/",
       "https://www.meuhedet.co.il/שאלות-ותשובות/"
     ],
-    "last_checked": "2026-12-11T11:46:59.367988+00:00",
+    "last_checked": "2026-12-12T11:16:21.296592+00:00",
     "first_seen": "2026-08-06T02:32:28.964228+00:00"
   },
   "שיבא": {
@@ -38247,7 +38303,7 @@
       "https://www.sheba.co.il/psychiatry",
       "https://www.sheba.co.il/rehabilitation"
     ],
-    "last_checked": "2026-12-11T11:47:03.992198+00:00",
+    "last_checked": "2026-12-12T11:16:25.771554+00:00",
     "first_seen": "2026-08-06T02:34:15.549780+00:00"
   },
   "איכילוב": {
@@ -38374,7 +38430,7 @@
       "https://jobs.tasmc.org.il/Positions/redmatch-apply/redmatch.apply.html?compPositionID=199798",
       "https://jobs.tasmc.org.il/Positions/redmatch-apply/redmatch.apply.html?compPositionID=199851"
     ],
-    "last_checked": "2026-12-11T11:47:11.439298+00:00",
+    "last_checked": "2026-12-12T11:16:31.953168+00:00",
     "first_seen": "2026-08-06T02:38:02.624574+00:00"
   },
   "מדיקל סנטר הרצליה": {
@@ -38467,7 +38523,7 @@
       "https://www.google.com/maps/place/Medinat+ha-Yehudim+St+89,+Hertsliya/@32.1663912,34.8082569,17z/data=!3m1!4b1!4m6!3m5!1s0x151d488c27aa103d:0x864f1ddf990b04e2!8m2!3d32.1663867!4d34.8108372!16s%2Fg%2F11pvcvdtyy?entry=ttu&g_ep=EgoyMDI1MDcyMC4wIKXMDSoASAFQAw%3D%3D",
       "https://www.google.com/maps/place/Sea+View,+Hahoshlim+St+8,+Hertsliya/@32.1591993,34.8036388,17z/data=!3m1!4b1!4m6!3m5!1s0x151d48edeca35e31:0x3fb91a97255705ce!8m2!3d32.1591948!4d34.8062191!16s%2Fg%2F11sqtysf98?entry=ttu&g_ep=EgoyMDI1MDcyMC4wIKXMDSoASAFQAw%3D%3D"
     ],
-    "last_checked": "2026-12-11T11:47:17.689123+00:00",
+    "last_checked": "2026-12-12T11:16:38.209651+00:00",
     "first_seen": "2026-08-06T02:43:08.094387+00:00"
   },
   "רשות שדות התעופה": {
@@ -38598,7 +38654,7 @@
       "https://www.iaa.gov.il/tenders-and-contracts/notifications/",
       "https://www.iaa.gov.il/tenders-and-contracts/tenders-archive/"
     ],
-    "last_checked": "2026-12-11T11:47:23.598115+00:00",
+    "last_checked": "2026-12-12T11:17:04.831506+00:00",
     "first_seen": "2026-08-06T02:51:33.356466+00:00"
   },
   "חברת החשמל": {
@@ -38612,7 +38668,7 @@
       "https://www.iec.co.il/content/career/contentpages/jobinterviewtips",
       "https://www.iec.co.il/content/career/videopages/recruitment"
     ],
-    "last_checked": "2026-12-11T11:47:28.917981+00:00",
+    "last_checked": "2026-12-12T11:17:10.090445+00:00",
     "first_seen": "2026-08-06T02:52:08.229780+00:00"
   },
   "Truecaller": {
@@ -38660,7 +38716,7 @@
       "https://www.truecaller.com/truecaller-for-ios?utm_source=WebMain&utm_medium=Footer",
       "https://www.truecaller.com/truecaller-policy-statements"
     ],
-    "last_checked": "2026-12-11T11:47:35.572903+00:00",
+    "last_checked": "2026-12-12T11:17:16.169065+00:00",
     "first_seen": "2026-08-08T11:46:04.527581+00:00"
   },
   "ScaleOps": {
@@ -38796,7 +38852,7 @@
       "https://www.redditinc.com/policies/privacy-policy",
       "https://zeit.co/privacy"
     ],
-    "last_checked": "2026-12-11T11:47:39.215849+00:00",
+    "last_checked": "2026-12-12T11:17:19.705668+00:00",
     "first_seen": "2026-08-08T11:46:51.209507+00:00"
   },
   "Zesty": {
@@ -38848,7 +38904,7 @@
       "https://zesty.co/security-overview/",
       "https://zesty.co/vulnerability-disclosure-policy/"
     ],
-    "last_checked": "2026-12-11T11:47:41.811309+00:00",
+    "last_checked": "2026-12-12T11:17:22.295248+00:00",
     "first_seen": "2026-08-08T11:46:55.195427+00:00"
   },
   "Knot": {
@@ -38899,7 +38955,7 @@
       "https://www.linkedin.com/in/charleyma/",
       "https://www.linkedin.com/in/lydiajett/"
     ],
-    "last_checked": "2026-12-11T11:47:44.961727+00:00",
+    "last_checked": "2026-12-12T11:17:25.451013+00:00",
     "first_seen": "2026-08-08T11:47:04.891206+00:00"
   },
   "Melio": {
@@ -38951,7 +39007,7 @@
       "https://melio.com/releases/accountants2025/",
       "https://melio.com/xero-melio-faq/"
     ],
-    "last_checked": "2026-12-11T11:47:48.378816+00:00",
+    "last_checked": "2026-12-12T11:17:28.696322+00:00",
     "first_seen": "2026-08-08T11:47:08.211563+00:00"
   },
   "8fig": {
@@ -38986,7 +39042,7 @@
       "https://www.8fig.co/seller-stories/",
       "https://www.8fig.co/service-guidelines/"
     ],
-    "last_checked": "2026-12-11T12:06:21.625793+00:00",
+    "last_checked": "2026-12-12T11:37:45.564615+00:00",
     "first_seen": "2026-08-08T11:47:15.408260+00:00"
   },
   "WeSki": {
@@ -38994,7 +39050,7 @@
       "https://jobseekers.workable.com/hc/en",
       "https://www.weski.com"
     ],
-    "last_checked": "2026-12-11T11:47:58.673174+00:00",
+    "last_checked": "2026-12-12T11:17:38.827640+00:00",
     "first_seen": "2026-08-08T11:47:18.117533+00:00"
   },
   "Elementor": {
@@ -39039,7 +39095,7 @@
       "https://wordpress.org/support/plugin/elementor/reviews/",
       "https://www.tiktok.com/@elementor"
     ],
-    "last_checked": "2026-12-11T11:48:03.387257+00:00",
+    "last_checked": "2026-12-12T11:17:43.539708+00:00",
     "first_seen": "2026-08-08T11:47:33.729822+00:00"
   },
   "Chargeflow": {
@@ -39139,7 +39195,7 @@
       "https://www.spotify.com/uk/legal/privacy-policy/",
       "https://www.tiktok.com/legal/privacy-policy?lang=en"
     ],
-    "last_checked": "2026-12-11T11:48:06.905638+00:00",
+    "last_checked": "2026-12-12T11:17:47.213506+00:00",
     "first_seen": "2026-08-08T11:48:00.471612+00:00"
   },
   "Autofleet": {
@@ -39187,7 +39243,7 @@
       "https://autofleet.io/taxi-operations",
       "https://lp.autofleet.io/run-your-fleet-with-confidence-from-plan-to-execution"
     ],
-    "last_checked": "2026-12-11T11:48:10.556908+00:00",
+    "last_checked": "2026-12-12T11:17:51.275848+00:00",
     "first_seen": "2026-08-08T11:48:03.354259+00:00"
   },
   "Suridata": {
@@ -39382,7 +39438,7 @@
       "https://www.suridata.ai/use-cases/third-party-and-saas-to-saas-security/",
       "https://www.suridata.ai/welcome"
     ],
-    "last_checked": "2026-12-11T11:48:17.681903+00:00",
+    "last_checked": "2026-12-12T11:17:56.126393+00:00",
     "first_seen": "2026-08-08T11:48:06.883501+00:00"
   },
   "Loox": {
@@ -39425,7 +39481,7 @@
       "https://www.instagram.com/p/C_0CchyN5wq/",
       "https://www.instagram.com/p/C_z6TU6N4_b/"
     ],
-    "last_checked": "2026-12-11T11:48:22.145370+00:00",
+    "last_checked": "2026-12-12T11:18:00.214683+00:00",
     "first_seen": "2026-08-08T11:48:44.677621+00:00"
   },
   "Superwise.ai": {
@@ -39479,7 +39535,7 @@
       "https://superwise.ai/use-cases/chat-project-workspace/",
       "https://superwise.ai/use-cases/chat-replace-chatgpt/"
     ],
-    "last_checked": "2026-12-11T11:48:25.493272+00:00",
+    "last_checked": "2026-12-12T11:18:03.548875+00:00",
     "first_seen": "2026-08-08T11:49:11.241356+00:00"
   },
   "Arpeely": {
@@ -39488,7 +39544,7 @@
       "https://www.arpeely.com/joinus",
       "https://www.comeet.com/jobs/arpeely/57.001"
     ],
-    "last_checked": "2026-12-11T11:48:29.842655+00:00",
+    "last_checked": "2026-12-12T11:18:07.860434+00:00",
     "first_seen": "2026-08-08T11:49:41.378698+00:00"
   },
   "DoorLoop": {
@@ -39579,7 +39635,7 @@
       "https://www.intercom.com/terms-and-policies#privacy",
       "https://www.linkedin.com/legal/privacy-policy"
     ],
-    "last_checked": "2026-12-11T11:48:33.510637+00:00",
+    "last_checked": "2026-12-12T11:18:10.521021+00:00",
     "first_seen": "2026-08-08T11:49:46.159172+00:00"
   },
   "BeamUP": {
@@ -39593,7 +39649,7 @@
       "https://job-boards.eu.greenhouse.io/beamup/jobs/5011183101",
       "https://my.greenhouse.io/users/sign_in?job_board=beamup&source=job_alert_board"
     ],
-    "last_checked": "2026-12-11T11:48:36.260298+00:00",
+    "last_checked": "2026-12-12T11:18:13.018726+00:00",
     "first_seen": "2026-08-08T11:49:48.784104+00:00"
   },
   "SkyPath": {
@@ -39601,7 +39657,7 @@
       "https://breezy.hr/m/portal?utm_source=Portal&utm_medium=Referral&utm_campaign=Portal",
       "https://skypath.io/"
     ],
-    "last_checked": "2026-12-11T11:48:40.674533+00:00",
+    "last_checked": "2026-12-12T11:18:16.105644+00:00",
     "first_seen": "2026-08-08T11:49:51.992669+00:00"
   },
   "Applitools": {
@@ -39682,7 +39738,7 @@
       "https://www.glassdoor.com/Overview/Working-at-Applitools-EI_IE2062636.11,21.htm",
       "https://www.slideshare.net/Applitools/"
     ],
-    "last_checked": "2026-12-11T11:48:45.734061+00:00",
+    "last_checked": "2026-12-12T11:18:20.701640+00:00",
     "first_seen": "2026-08-08T11:50:02.150817+00:00"
   },
   "Fireblocks": {
@@ -39803,6 +39859,7 @@
       "https://start-chat.com/slack/fireblocks/p40AzH?UID=ddceec7c-190c-4155-b002-6d2af8f2950b.1790522684970",
       "https://start-chat.com/slack/fireblocks/p40AzH?UID=e4c6e7a8-bcf7-433f-98be-cef5f2d15824.1787952548843",
       "https://start-chat.com/slack/fireblocks/p40AzH?UID=e4d939cf-631c-49c0-9a85-4dffd0a4880f.1787655564350",
+      "https://start-chat.com/slack/fireblocks/p40AzH?UID=e68895c7-6da8-4cb0-9483-0d817e461dff.1797074303135&kt=1797074305&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers",
       "https://start-chat.com/slack/fireblocks/p40AzH?UID=ea4b9f22-5124-4ff2-a1e9-4176ce678ba2.1795677562202&kt=1795677562&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers",
       "https://start-chat.com/slack/fireblocks/p40AzH?UID=ebe5fdc5-448d-4ef9-91c4-3cad08b6d707.1790433534855",
       "https://start-chat.com/slack/fireblocks/p40AzH?UID=ec474965-625a-437c-b152-25edd2b78b1d.1795331922865&kt=1795331922&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers",
@@ -39918,6 +39975,7 @@
       "https://start-chat.com/tg/fireblocks/rqaBUr?UID=ddceec7c-190c-4155-b002-6d2af8f2950b.1790522684970",
       "https://start-chat.com/tg/fireblocks/rqaBUr?UID=e4c6e7a8-bcf7-433f-98be-cef5f2d15824.1787952548843",
       "https://start-chat.com/tg/fireblocks/rqaBUr?UID=e4d939cf-631c-49c0-9a85-4dffd0a4880f.1787655564350",
+      "https://start-chat.com/tg/fireblocks/rqaBUr?UID=e68895c7-6da8-4cb0-9483-0d817e461dff.1797074303135&kt=1797074305&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers",
       "https://start-chat.com/tg/fireblocks/rqaBUr?UID=ea4b9f22-5124-4ff2-a1e9-4176ce678ba2.1795677562202&kt=1795677562&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers",
       "https://start-chat.com/tg/fireblocks/rqaBUr?UID=ebe5fdc5-448d-4ef9-91c4-3cad08b6d707.1790433534855",
       "https://start-chat.com/tg/fireblocks/rqaBUr?UID=ec474965-625a-437c-b152-25edd2b78b1d.1795331922865&kt=1795331922&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers",
@@ -40251,7 +40309,7 @@
       "https://www.fireblocks.com/use-case/corporate-treasury",
       "https://www.fireblocks.com/use-case/trading-brokerage"
     ],
-    "last_checked": "2026-12-11T11:48:53.210683+00:00",
+    "last_checked": "2026-12-12T11:18:32.232567+00:00",
     "first_seen": "2026-08-08T11:53:06.528737+00:00"
   },
   "Clinch": {
@@ -40299,7 +40357,7 @@
       "https://www.clinch.co/positions/team-lead",
       "https://www.greatplacetowork.com/certified-company/7044166"
     ],
-    "last_checked": "2026-12-11T11:48:56.885531+00:00",
+    "last_checked": "2026-12-12T11:18:35.323046+00:00",
     "first_seen": "2026-08-08T11:53:09.397715+00:00"
   },
   "ForwardAI": {
@@ -40374,7 +40432,7 @@
       "https://www.forwardly.com/?__hstc=122220308.efe4edee9bf9c58acad92ad0a02f70cd.1788702713568.1788702713568.1788702713568.1&__hssc=122220308.1.1788702713568&__hsfp=5f4c99a096b4446777bfb638a922188a",
       "https://www.forwardly.com/?__hstc=122220308.fa2546d214f1dd761fecd5d08f6586c5.1795591242888.1795591242888.1795591242888.1&__hssc=122220308.1.1795591242888&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a"
     ],
-    "last_checked": "2026-12-11T11:49:23.461335+00:00",
+    "last_checked": "2026-12-12T11:19:01.906246+00:00",
     "first_seen": "2026-08-08T11:53:15.941521+00:00"
   },
   "Nexxen": {
@@ -40405,7 +40463,7 @@
       "https://nexxen.com/ssp/",
       "https://nexxen.com/tv-intelligence/"
     ],
-    "last_checked": "2026-12-11T11:49:26.146392+00:00",
+    "last_checked": "2026-12-12T11:19:04.521774+00:00",
     "first_seen": "2026-08-08T11:53:18.581438+00:00"
   },
   "AirEye": {
@@ -40431,7 +40489,7 @@
       "https://aireye.tech/who-we-are/",
       "https://wordpress.org/documentation/article/faq-troubleshooting/"
     ],
-    "last_checked": "2026-12-11T11:49:29.288473+00:00",
+    "last_checked": "2026-12-12T11:19:07.839539+00:00",
     "first_seen": "2026-08-08T11:53:21.634099+00:00"
   },
   "aiOla": {
@@ -40443,7 +40501,7 @@
       "https://customer.support.aiola.com/servicedesk/customer/portals",
       "https://trust.aiola.ai/?tab=overview"
     ],
-    "last_checked": "2026-12-11T11:49:35.165616+00:00",
+    "last_checked": "2026-12-12T11:19:11.638525+00:00",
     "first_seen": "2026-08-08T11:53:25.282084+00:00"
   },
   "Seal Security": {
@@ -40516,6 +40574,7 @@
       "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=8ef8eb12-c32b-48a2-9b24-8088657f9d5d.1790176532564",
       "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=903d7725-45bc-434d-a66d-c5b68db5b6bc.1792563866239&kt=1792563866&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=9132ca61-e10f-4006-9212-bf0dcb5d3b31.1790700502357",
+      "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=916c0bd7-e5db-4fc9-8cf1-0b7a8c8ccc2c.1797074352125&kt=1797074352&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=92461e76-574e-447f-aa0a-433615f08db6.1791306005826&kt=1791306005&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=93f38faa-6b4a-4844-9545-bdb924399151.1793959440867&kt=1793959441&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://login.start-chat.com/modal/6216adb4-bd66-4ef4-b795-c0ced3706551/schedule?magicLinkId=Q2W6k9&UID=9c426994-1e59-44cc-8e3b-a8826408ab44.1793788766397&kt=1793788766&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
@@ -40631,6 +40690,7 @@
       "https://start-chat.com/slack/seal.security/fDjf3c?UID=8ef8eb12-c32b-48a2-9b24-8088657f9d5d.1790176532564",
       "https://start-chat.com/slack/seal.security/fDjf3c?UID=903d7725-45bc-434d-a66d-c5b68db5b6bc.1792563866239&kt=1792563866&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://start-chat.com/slack/seal.security/fDjf3c?UID=9132ca61-e10f-4006-9212-bf0dcb5d3b31.1790700502357",
+      "https://start-chat.com/slack/seal.security/fDjf3c?UID=916c0bd7-e5db-4fc9-8cf1-0b7a8c8ccc2c.1797074352125&kt=1797074352&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://start-chat.com/slack/seal.security/fDjf3c?UID=92461e76-574e-447f-aa0a-433615f08db6.1791306005826&kt=1791306005&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://start-chat.com/slack/seal.security/fDjf3c?UID=93f38faa-6b4a-4844-9545-bdb924399151.1793959440867&kt=1793959441&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
       "https://start-chat.com/slack/seal.security/fDjf3c?UID=9c426994-1e59-44cc-8e3b-a8826408ab44.1793788766397&kt=1793788766&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers",
@@ -40690,7 +40750,7 @@
       "https://www.seal.security/product",
       "https://www.seal.security/seal-runtime"
     ],
-    "last_checked": "2026-12-11T11:49:40.652457+00:00",
+    "last_checked": "2026-12-12T11:19:41.754286+00:00",
     "first_seen": "2026-08-08T11:53:28.133087+00:00"
   },
   "Zenity": {
@@ -40859,7 +40919,7 @@
       "https://zenity.io/vdp",
       "https://zenity.io/zenity-security-assessment-hub"
     ],
-    "last_checked": "2026-12-11T11:49:46.149275+00:00",
+    "last_checked": "2026-12-12T11:20:06.694944+00:00",
     "first_seen": "2026-08-08T11:53:33.591140+00:00"
   },
   "Sentra": {
@@ -40903,7 +40963,7 @@
       "https://sentra.io/use-cases/unstructured-data-classification",
       "https://sentra.io/warehouse-platform-support"
     ],
-    "last_checked": "2026-12-11T11:49:50.710400+00:00",
+    "last_checked": "2026-12-12T11:20:10.415202+00:00",
     "first_seen": "2026-08-08T11:53:37.828092+00:00"
   },
   "Chaos Labs": {
@@ -40922,7 +40982,7 @@
       "https://www.comeet.com/jobs/chaoslabs/E8.007/solutions-architect---ai/46.F6A",
       "https://www.comeet.com/jobs/chaoslabs/E8.007/solutions-architect---ai/46.F6D"
     ],
-    "last_checked": "2026-12-11T11:49:53.613772+00:00",
+    "last_checked": "2026-12-12T11:20:13.050066+00:00",
     "first_seen": "2026-08-08T11:53:43.401033+00:00"
   },
   "Seraphic Security": {
@@ -41093,7 +41153,7 @@
       "https://www.taboola.com/privacy-policy",
       "https://www.vidyard.com/privacy/"
     ],
-    "last_checked": "2026-12-11T11:49:59.475591+00:00",
+    "last_checked": "2026-12-12T11:20:18.202188+00:00",
     "first_seen": "2026-08-08T11:53:46.254582+00:00"
   },
   "D-ID": {
@@ -41159,7 +41219,7 @@
       "https://www.outbrain.com/legal/privacy#privacy-policy",
       "https://www.zoominfo.com/legal/privacy-policy"
     ],
-    "last_checked": "2026-12-11T11:50:03.563426+00:00",
+    "last_checked": "2026-12-12T11:20:21.850187+00:00",
     "first_seen": "2026-08-08T11:53:53.527333+00:00"
   },
   "Forter": {
@@ -41248,7 +41308,7 @@
       "https://www.forter.com/platform/payment-optimization/",
       "https://www.forter.com/sales/"
     ],
-    "last_checked": "2026-12-11T11:50:06.836898+00:00",
+    "last_checked": "2026-12-12T11:20:24.784442+00:00",
     "first_seen": "2026-08-08T11:53:56.609673+00:00"
   },
   "Island": {
@@ -41432,7 +41492,7 @@
       "https://www.island.io/request-a-quote",
       "https://www.island.io/schedule-demo"
     ],
-    "last_checked": "2026-12-11T11:50:12.368768+00:00",
+    "last_checked": "2026-12-12T11:20:29.603400+00:00",
     "first_seen": "2026-08-08T11:56:18.449685+00:00"
   },
   "Tipalti": {
@@ -41440,6 +41500,7 @@
       "https://business.brighttalk.com/company/privacy-policy/",
       "https://business.safety.google/privacy/",
       "https://documents.marketo.com/legal/cookies/",
+      "https://help.tipalti.com/hc/en-us/articles/36948729673623-Access-Tipalti-help-resources",
       "https://hub.tipalti.com",
       "https://partners.tipalti.com/",
       "https://privacy.microsoft.com/en-US/privacystatement",
@@ -41531,7 +41592,7 @@
       "https://www.techtarget.com/privacy-policy-may25/?utm_source=cmp&utm_medium=banner&utm_campaign=consent&utm_term=privacy",
       "https://www.zoominfo.com/legal/privacy-policy"
     ],
-    "last_checked": "2026-12-11T11:50:16.814427+00:00",
+    "last_checked": "2026-12-12T11:20:54.636287+00:00",
     "first_seen": "2026-08-08T11:56:45.109426+00:00"
   },
   "Tastewise": {
@@ -41671,7 +41732,7 @@
       "https://tastewise.io/why-choose-tastewise?nab=1",
       "https://tastewise.io/why-choose-tastewise?nab=2"
     ],
-    "last_checked": "2026-12-11T11:50:21.765671+00:00",
+    "last_checked": "2026-12-12T11:20:58.609103+00:00",
     "first_seen": "2026-08-08T11:56:48.092630+00:00"
   },
   "Artlist": {
@@ -41721,7 +41782,7 @@
       "https://www.artlistjobs.io/job-page/F5.274",
       "https://www.artlistjobs.io/job-page/F9.D62"
     ],
-    "last_checked": "2026-12-11T11:50:25.189861+00:00",
+    "last_checked": "2026-12-12T11:21:01.803841+00:00",
     "first_seen": "2026-08-08T11:57:18.559115+00:00"
   },
   "Navina AI": {
@@ -41774,7 +41835,7 @@
       "https://www.navina.ai/who-we-serve/#acos-msos",
       "https://www.navina.ai/who-we-serve/health-plans"
     ],
-    "last_checked": "2026-12-11T11:50:29.633305+00:00",
+    "last_checked": "2026-12-12T11:21:06.232197+00:00",
     "first_seen": "2026-08-08T11:57:27.284960+00:00"
   },
   "Liquidity Group": {
@@ -41799,7 +41860,7 @@
       "https://www.liquidity.com/job-detail?id=8B.A65",
       "https://www.liquidity.com/job-detail?id=95.F6B"
     ],
-    "last_checked": "2026-12-11T11:50:56.212510+00:00",
+    "last_checked": "2026-12-12T11:21:32.821072+00:00",
     "first_seen": "2026-08-08T11:57:31.114699+00:00"
   },
   "Viola Credit": {
@@ -41809,6 +41870,7 @@
       "https://api.dueto.io/Redirect/wGnV1Hph-d0?utm_source=Viola+Group+job+board&utm_medium=getro.com&gh_src=Viola+Group+job+board",
       "https://careers.viola-group.com/companies",
       "https://careers.viola-group.com/companies/4m-analytics#content",
+      "https://careers.viola-group.com/companies/4m-analytics/jobs/102669201-software-engineer-algo-team#content",
       "https://careers.viola-group.com/companies/4m-analytics/jobs/90966592-gis-engineer#content",
       "https://careers.viola-group.com/companies/4m-analytics/jobs/91202408-software-engineer-geotech-team#content",
       "https://careers.viola-group.com/companies/4m-analytics/jobs/92404672-enterprise-customer-success-manager-public-sector#content",
@@ -41850,6 +41912,7 @@
       "https://careers.viola-group.com/companies/buildots/jobs/101653285-performance-marketing-manager#content",
       "https://careers.viola-group.com/companies/buildots/jobs/101813244-senior-full-stack-engineer-mobile-team#content",
       "https://careers.viola-group.com/companies/buildots/jobs/102508803-associate-director-account-management-owners#content",
+      "https://careers.viola-group.com/companies/buildots/jobs/102653438-schedule-integration-specialist#content",
       "https://careers.viola-group.com/companies/buildots/jobs/88983971-it-administrator#content",
       "https://careers.viola-group.com/companies/buildots/jobs/89324721-process-operations-specialist#content",
       "https://careers.viola-group.com/companies/buildots/jobs/89377845-bookkeeper#content",
@@ -42019,6 +42082,7 @@
       "https://careers.viola-group.com/companies/chargeflow-2/jobs/96823693-vp-sales#content",
       "https://careers.viola-group.com/companies/chargeflow-2/jobs/98075455-customer-support-representative#content",
       "https://careers.viola-group.com/companies/cowbell-cyber-2#content",
+      "https://careers.viola-group.com/companies/cowbell-cyber-2/jobs/102731027-underwriter-nw-region#content",
       "https://careers.viola-group.com/companies/cowbell-cyber-2/jobs/89124488-territory-sales-manager-west#content",
       "https://careers.viola-group.com/companies/cowbell-cyber-2/jobs/90254430-claims-counsel#content",
       "https://careers.viola-group.com/companies/cowbell-cyber-2/jobs/90254431-claims-counsel#content",
@@ -42609,7 +42673,7 @@
       "https://www.withfaye.com/careers/SecOps-Specialist-0C.F69/?utm_source=Viola+Group+job+board&utm_medium=getro.com&gh_src=Viola+Group+job+board",
       "https://www.withfaye.com/careers/Senior-Product-Analyst-B7.373/?utm_source=Viola+Group+job+board&utm_medium=getro.com&gh_src=Viola+Group+job+board"
     ],
-    "last_checked": "2026-12-11T11:51:00.465363+00:00",
+    "last_checked": "2026-12-12T11:21:41.091616+00:00",
     "first_seen": "2026-08-08T11:57:38.795834+00:00"
   },
   "Vim": {
@@ -42667,7 +42731,7 @@
       "https://www.getvim.com/value-based-care-solutions/",
       "https://www.getvim.com/why-vim/"
     ],
-    "last_checked": "2026-12-11T11:51:03.966411+00:00",
+    "last_checked": "2026-12-12T11:21:44.405633+00:00",
     "first_seen": "2026-08-08T11:58:05.379284+00:00"
   },
   "K Health": {
@@ -42866,7 +42930,7 @@
       "https://www.khealth.com/ourteam",
       "https://www.khealth.com/product"
     ],
-    "last_checked": "2026-12-11T11:51:34.555661+00:00",
+    "last_checked": "2026-12-12T11:22:15.017474+00:00",
     "first_seen": "2026-08-08T11:58:11.335457+00:00"
   },
   "CrowdStrike": {
@@ -42968,7 +43032,7 @@
       "https://www.crowdstrike.com/pt-br/careers/",
       "https://www.crowdstrike.com/tech-hub/"
     ],
-    "last_checked": "2026-12-11T11:51:39.910082+00:00",
+    "last_checked": "2026-12-12T11:22:41.756889+00:00",
     "first_seen": "2026-08-08T11:58:17.481767+00:00"
   },
   "Bond Sports": {
@@ -42985,7 +43049,7 @@
       "https://www.comeet.com/jobs/bondsports/F7.009/senior-ai-engineer/DA.270",
       "https://www.comeet.com/jobs/bondsports/F7.009/senior-backend-engineer-core-platform/3D.37D"
     ],
-    "last_checked": "2026-12-11T11:51:45.280494+00:00",
+    "last_checked": "2026-12-12T11:22:46.469111+00:00",
     "first_seen": "2026-08-08T11:58:36.037344+00:00"
   },
   "Connecteam": {
@@ -43147,6 +43211,14 @@
       "https://connecteam.com/careers/6286164004",
       "https://connecteam.com/careers/6286165004",
       "https://connecteam.com/careers/6286166004",
+      "https://connecteam.com/careers/6288489004",
+      "https://connecteam.com/careers/6288509004",
+      "https://connecteam.com/careers/6288510004",
+      "https://connecteam.com/careers/6288511004",
+      "https://connecteam.com/careers/6288512004",
+      "https://connecteam.com/careers/6288513004",
+      "https://connecteam.com/careers/6288514004",
+      "https://connecteam.com/careers/6288515004",
       "https://connecteam.com/case-studies/",
       "https://connecteam.com/connecteam-compare/",
       "https://connecteam.com/contact/connect/",
@@ -43198,7 +43270,7 @@
       "https://trust.connecteam.com/",
       "https://trust.connecteam.com/overview"
     ],
-    "last_checked": "2026-12-11T11:52:11.901732+00:00",
+    "last_checked": "2026-12-12T11:23:28.236877+00:00",
     "first_seen": "2026-08-08T11:59:02.288583+00:00"
   },
   "Onyx Security": {
@@ -43253,7 +43325,7 @@
       "https://www.onyx.security/platform/ai-roi",
       "https://www.onyx.security/platform/ai-security"
     ],
-    "last_checked": "2026-12-11T11:52:15.348797+00:00",
+    "last_checked": "2026-12-12T11:23:31.534361+00:00",
     "first_seen": "2026-08-08T11:59:06.033242+00:00"
   },
   "NVIDIA": {
@@ -46303,7 +46375,7 @@
       "https://www.comeet.com/jobs/zeronetworks/39.00F/software-engineer-data-platform/F0.E46?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply",
       "https://www.comeet.com/jobs/zeronetworks/39.00F/windows-developer/8F.47F?utm_source=techmap&utm_medium=csv&utm_campaign=github&utm_term=apply"
     ],
-    "last_checked": "2026-12-11T11:30:04.561870+00:00",
+    "last_checked": "2026-12-12T10:59:38.608248+00:00",
     "first_seen": "2026-08-11T20:09:16.575226+00:00"
   },
   "אינטרנט רימון": {
@@ -46420,7 +46492,7 @@
       "https://rimon.net.il/wp-content/uploads/2026/10/privacy-policy-2026.pdf",
       "https://wa.me/972526992377"
     ],
-    "last_checked": "2026-12-11T11:52:19.741520+00:00",
+    "last_checked": "2026-12-12T11:23:35.868433+00:00",
     "first_seen": "2026-08-11T20:30:27.264645+00:00"
   },
   "Teva Pharmaceuticals": {
@@ -46445,7 +46517,7 @@
       "https://www.tevapharm.com/your-career/what-we-do-at-teva/",
       "https://www.tevapharm.com/your-career/what-we-do/"
     ],
-    "last_checked": "2026-12-11T11:52:24.463214+00:00",
+    "last_checked": "2026-12-12T11:23:40.275607+00:00",
     "first_seen": "2026-08-18T13:53:31.251508+00:00"
   },
   "Insulet Corporation": {
@@ -46470,7 +46542,7 @@
       "https://www.insulet.com/working-at-insulet/supporting-you",
       "https://www.insulet.com/workplaceawards"
     ],
-    "last_checked": "2026-12-11T11:52:27.470987+00:00",
+    "last_checked": "2026-12-12T11:23:42.905720+00:00",
     "first_seen": "2026-08-18T13:53:34.313160+00:00"
   },
   "Medtronic": {
@@ -46679,7 +46751,7 @@
       "https://www.tiktok.com/@zollmedical",
       "https://www.zoll.com/"
     ],
-    "last_checked": "2026-12-11T11:52:41.934512+00:00",
+    "last_checked": "2026-12-12T11:23:55.539617+00:00",
     "first_seen": "2026-08-18T13:53:50.735770+00:00"
   },
   "Nanox": {
@@ -46737,7 +46809,7 @@
       "https://www.nanox.vision/real/#workflow-automation-enhancing-efficiency",
       "https://www.nanox.vision/wp-content/uploads/2024/12/Nanox-CCPA-Privacy-Notice.pdf"
     ],
-    "last_checked": "2026-12-11T11:52:50.622094+00:00",
+    "last_checked": "2026-12-12T11:24:03.431211+00:00",
     "first_seen": "2026-08-18T13:53:58.446730+00:00"
   },
   "Insightec": {
@@ -46842,7 +46914,7 @@
       "https://insightec.com/scientific-community/",
       "https://insightec.com/treatment-centers/"
     ],
-    "last_checked": "2026-12-11T11:52:57.191241+00:00",
+    "last_checked": "2026-12-12T11:24:08.457103+00:00",
     "first_seen": "2026-08-18T13:54:05.710616+00:00"
   },
   "CathWorks": {
@@ -46866,7 +46938,7 @@
       "https://cathworks.bamboohr.com/careers/84",
       "https://news.medtronic.com/2026-04-20-Medtronic-completes-acquisition-of-CathWorks,-expanding-its-leadership-in-transforming-care-for-patients-with-cardiovascular-disease"
     ],
-    "last_checked": "2026-12-11T11:53:01.061876+00:00",
+    "last_checked": "2026-12-12T11:24:11.968105+00:00",
     "first_seen": "2026-08-18T13:54:25.404658+00:00"
   },
   "Lumenis": {
@@ -46952,7 +47024,7 @@
       "https://www.linkedin.com/company/lumenis",
       "https://x.com/LumenisInc"
     ],
-    "last_checked": "2026-12-11T11:53:03.977135+00:00",
+    "last_checked": "2026-12-12T11:24:14.564655+00:00",
     "first_seen": "2026-08-18T13:54:28.320908+00:00"
   },
   "Ibex Medical Analytics": {
@@ -46977,7 +47049,7 @@
       "https://theranica.com/jobs_cpt/government-sales-director-gsd/?cat_name=Sales",
       "https://www.nerivio.com/indication-safety-information"
     ],
-    "last_checked": "2026-12-11T11:53:31.077474+00:00",
+    "last_checked": "2026-12-12T11:24:41.496956+00:00",
     "first_seen": "2026-08-18T13:54:59.890940+00:00"
   },
   "Edwards Lifesciences": {
@@ -47046,7 +47118,7 @@
       "https://www.edwards.com/patients-care-partners/patient-resources/faq",
       "https://www.edwards.com/patients-care-partners/patient-support-center"
     ],
-    "last_checked": "2026-12-11T11:53:34.720675+00:00",
+    "last_checked": "2026-12-12T11:24:44.630345+00:00",
     "first_seen": "2026-08-18T13:55:04.171285+00:00"
   },
   "GE HealthCare": {
@@ -47118,7 +47190,7 @@
       "https://submit-irm.trustarc.com/services/validation/66c4cc7e-4cb1-4c8e-80cb-37064aaf2774",
       "https://www.eeoc.gov/sites/default/files/2022-10/22-088_EEOC_KnowYourRights_10_20.pdf"
     ],
-    "last_checked": "2026-12-11T11:53:40.407104+00:00",
+    "last_checked": "2026-12-12T11:24:54.168101+00:00",
     "first_seen": "2026-08-18T13:55:12.971852+00:00"
   },
   "Philips Israel": {
@@ -47164,7 +47236,7 @@
       "https://www.usa.philips.com/myphilips/login?_ga=2.194430692.894411589.1713937729-278690597.1708602329",
       "https://www.usa.philips.com/myphilips/register-your-product?_ga=2.194430692.894411589.1713937729-278690597.1708602329"
     ],
-    "last_checked": "2026-12-11T11:54:07.159205+00:00",
+    "last_checked": "2026-12-12T11:25:20.968849+00:00",
     "first_seen": "2026-08-18T13:55:39.885598+00:00"
   },
   "בזק": {
@@ -47266,7 +47338,7 @@
       "https://www.bezeq.co.il/serviceandsupport_my_bezeq/?internal_source=menu&WT.isp=menu&WT.isp=menu",
       "https://www.bezeqint.net/?WT.isp=footer"
     ],
-    "last_checked": "2026-12-11T11:54:33.746454+00:00",
+    "last_checked": "2026-12-12T11:25:47.569688+00:00",
     "first_seen": "2026-08-18T13:56:06.492656+00:00"
   },
   "קבוצת ניאופרם (Super-Pharm)": {
@@ -47325,7 +47397,7 @@
       "https://career.adamtotal.co.il/Jobs/JobDetails?token=dXBCajdYRU4wZlg1UUZxWXJRKzlyS1pNRFB6Ly8rZVNGSGhLNWloUW03OXBqSmw1ZGt2Mjh5SVJpR0hQVjR2ZQ==&shr=&eid=",
       "https://career.adamtotal.co.il/Jobs/JobDetails?token=dXBCajdYRU4wZlg1UUZxWXJRKzlyS1pNRFB6Ly8rZVNGSGhLNWloUW03OXQ4dldLbTF1alRLSThjTXRWOW5tcw==&shr=&eid="
     ],
-    "last_checked": "2026-12-11T11:54:38.399736+00:00",
+    "last_checked": "2026-12-12T11:25:51.242587+00:00",
     "first_seen": "2026-08-18T13:56:08.899180+00:00"
   },
   "קבוצת שטראוס": {
@@ -47482,7 +47554,7 @@
       "https://www.strauss-group.com/work-strauss/?jobid=24294",
       "https://www.strauss-water.com/"
     ],
-    "last_checked": "2026-12-11T11:54:44.030979+00:00",
+    "last_checked": "2026-12-12T11:25:56.378383+00:00",
     "first_seen": "2026-08-18T13:56:11.818874+00:00"
   },
   "סלקום": {
@@ -47533,7 +47605,7 @@
       "https://www.linkedin.com/company/cellcom/",
       "https://www.tiktok.com/@lifeatcellcom"
     ],
-    "last_checked": "2026-12-11T11:54:52.878700+00:00",
+    "last_checked": "2026-12-12T11:26:11.298595+00:00",
     "first_seen": "2026-08-18T13:56:27.336359+00:00"
   },
   "פרטנר": {
@@ -47641,7 +47713,7 @@
       "https://www.partner.co.il/u/terms-online-purchase",
       "https://www.partner.co.il/u/terms-purchasing-used-equipment"
     ],
-    "last_checked": "2026-12-11T11:55:13.040408+00:00",
+    "last_checked": "2026-12-12T11:26:31.110972+00:00",
     "first_seen": "2026-08-18T13:56:47.567903+00:00"
   },
   "קוקה קולה ישראל (CBC Group)": {
@@ -47660,7 +47732,7 @@
       "https://www.cbccom.com/on/demandware.static/-/Sites-cbc_group/default/pdf/compliance_procedures.pdf",
       "https://www.cbccom.com/ourstory_timeline_detailed.html"
     ],
-    "last_checked": "2026-12-11T11:56:32.492821+00:00",
+    "last_checked": "2026-12-12T11:27:49.371439+00:00",
     "first_seen": "2026-08-18T13:59:06.439079+00:00"
   },
   "בנק הפועלים": {
@@ -47816,7 +47888,7 @@
       "https://www.poalimequity.com/en",
       "https://www.poalimtech.com/en"
     ],
-    "last_checked": "2026-12-11T11:56:59.078807+00:00",
+    "last_checked": "2026-12-12T11:28:15.978631+00:00",
     "first_seen": "2026-08-18T13:59:13.373558+00:00"
   },
   "אל על": {
@@ -48137,7 +48209,7 @@
       "https://www.elal.com/unsubscribe?lang=En",
       "https://www.elal.com/unsubscribe?lang=HE"
     ],
-    "last_checked": "2026-12-11T11:57:03.607117+00:00",
+    "last_checked": "2026-12-12T11:28:42.608747+00:00",
     "first_seen": "2026-08-18T13:59:15.904121+00:00"
   },
   "תנובה": {
@@ -48165,7 +48237,7 @@
       "https://www.tnuva.co.il/jobs/?category=80",
       "https://www.tnuva.co.il/research-magazine/"
     ],
-    "last_checked": "2026-12-11T11:57:07.978147+00:00",
+    "last_checked": "2026-12-12T11:28:46.939823+00:00",
     "first_seen": "2026-08-18T13:59:18.294325+00:00"
   },
   "אלקטרה": {
@@ -48184,7 +48256,7 @@
       "https://www.electra.co.il/career/תהליך-הגיוס",
       "javscript:void(0);"
     ],
-    "last_checked": "2026-12-11T11:57:34.573731+00:00",
+    "last_checked": "2026-12-12T11:29:13.616780+00:00",
     "first_seen": "2026-08-18T13:59:28.816944+00:00"
   },
   "אסם-נסטלה": {
@@ -48213,7 +48285,7 @@
       "https://www.delek.co.il/%d7%98%d7%a2%d7%99%d7%a0%d7%94-%d7%97%d7%a9%d7%9e%d7%9c%d7%99%d7%aa/",
       "https://www.sqlink.com"
     ],
-    "last_checked": "2026-12-11T11:57:40.632385+00:00",
+    "last_checked": "2026-12-12T11:29:17.935417+00:00",
     "first_seen": "2026-08-18T13:59:39.240114+00:00"
   },
   "Zafran": {
@@ -48233,7 +48305,7 @@
       "https://www.zafran.io/threat-research",
       "https://www.zafran.io/use-cases/agentic-exposure-management"
     ],
-    "last_checked": "2026-12-11T11:57:44.776207+00:00",
+    "last_checked": "2026-12-12T11:29:22.198546+00:00",
     "first_seen": "2026-08-24T11:50:00.532109+00:00"
   },
   "Wix": {
@@ -48283,7 +48355,7 @@
       "https://www.wix.com/wix-capital",
       "https://www.wix.engineering/"
     ],
-    "last_checked": "2026-12-11T11:58:11.509363+00:00",
+    "last_checked": "2026-12-12T11:29:48.954750+00:00",
     "first_seen": "2026-08-24T11:50:27.458706+00:00"
   },
   "monday.com": {
@@ -48368,7 +48440,7 @@
       "https://www.startupforstartup.com/ww/how-actions-define-company-culture/",
       "https://www.startupforstartup.com/ww/sfs-talks-impact-driven-leadership/"
     ],
-    "last_checked": "2026-12-11T11:58:18.190320+00:00",
+    "last_checked": "2026-12-12T11:30:15.697026+00:00",
     "first_seen": "2026-08-24T11:50:35.595910+00:00"
   },
   "Wiz": {
@@ -48687,7 +48759,7 @@
       "https://www.wiz.io/trust-center",
       "https://www.wiz.io/vulnerability-database"
     ],
-    "last_checked": "2026-12-11T11:58:22.014842+00:00",
+    "last_checked": "2026-12-12T11:30:19.858363+00:00",
     "first_seen": "2026-08-24T11:51:08.611287+00:00"
   },
   "Snyk": {
@@ -48875,7 +48947,7 @@
       "https://updates.snyk.io/",
       "https://www.aiseceng.io/"
     ],
-    "last_checked": "2026-12-11T11:58:27.021979+00:00",
+    "last_checked": "2026-12-12T11:30:25.077928+00:00",
     "first_seen": "2026-08-24T11:51:14.313891+00:00"
   },
   "Yotpo": {
@@ -48974,7 +49046,7 @@
       "https://yap.yotpo.com/#/?modal=contact_support",
       "https://yotpornd.substack.com/"
     ],
-    "last_checked": "2026-12-11T11:58:53.650595+00:00",
+    "last_checked": "2026-12-12T11:30:51.792068+00:00",
     "first_seen": "2026-08-24T11:52:32.861198+00:00"
   },
   "JFrog": {
@@ -49189,7 +49261,13 @@
       "https://join.jfrog.com/job/?job=8444392&gh_jid=8444392",
       "https://join.jfrog.com/job/?job=8448347&gh_jid=8448347",
       "https://join.jfrog.com/job/?job=8448606&gh_jid=8448606",
+      "https://join.jfrog.com/job/?job=8451275&gh_jid=8451275",
+      "https://join.jfrog.com/job/?job=8472164&gh_jid=8472164",
+      "https://join.jfrog.com/job/?job=8472494&gh_jid=8472494",
+      "https://join.jfrog.com/job/?job=8472564&gh_jid=8472564",
+      "https://join.jfrog.com/job/?job=8472599&gh_jid=8472599",
       "https://join.jfrog.com/job/?job=8472757&gh_jid=8472757",
+      "https://join.jfrog.com/job/?job=8474721&gh_jid=8474721",
       "https://join.jfrog.com/positions?gh_department=39289",
       "https://join.jfrog.com/positions?gh_department=39290",
       "https://join.jfrog.com/positions?gh_department=39291",
@@ -49226,7 +49304,7 @@
       "https://status.jfrog.io/",
       "https://www.jfrog.com/confluence/pages/viewpage.action?pageId=46107472"
     ],
-    "last_checked": "2026-12-11T11:58:53.755986+00:00",
+    "last_checked": "2026-12-12T11:30:55.547762+00:00",
     "first_seen": "2026-08-24T11:53:01.653899+00:00"
   },
   "WalkMe": {
@@ -49309,7 +49387,7 @@
       "https://www.walkme.com/why-walkme/",
       "https://www.walkme.com/workflow-accelerators/"
     ],
-    "last_checked": "2026-12-11T11:58:58.297585+00:00",
+    "last_checked": "2026-12-12T11:31:00.090438+00:00",
     "first_seen": "2026-08-24T11:53:11.306907+00:00"
   },
   "Armis": {
@@ -49713,6 +49791,7 @@
       "https://nexusconnect.io/?__hstc=125082197.6a85c738513d72647132f748b39f7801.1796456250717.1796456250717.1796456250717.1&__hssc=125082197.1.1796456250717&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://nexusconnect.io/?__hstc=125082197.6e306edf24a4b0569028276b5cb6ab2e.1796752984083.1796752984083.1796752984083.1&__hssc=125082197.1.1796752984083&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://nexusconnect.io/?__hstc=125082197.763ec16c35f1136c8743f5f3bb6d931e.1793962235343.1793962235343.1793962235343.1&__hssc=125082197.1.1793962235343&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
+      "https://nexusconnect.io/?__hstc=125082197.799166f2da417442d2de63c5f4f507b2.1797075061336.1797075061336.1797075061336.1&__hssc=125082197.1.1797075061337&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
       "https://nexusconnect.io/?__hstc=125082197.7ef6bba461ff3173fa1547a0b69f56ee.1796904613922.1796904613922.1796904613922.1&__hssc=125082197.1.1796904613922&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
       "https://nexusconnect.io/?__hstc=125082197.86628f58546da708c2a4ff7c475e24cb.1796387667166.1796387667166.1796387667166.1&__hssc=125082197.1.1796387667166&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://nexusconnect.io/?__hstc=125082197.88655278ce30fde97180e6da1cd5c82c.1790620766623.1790620766623.1790620766623.1&__hssc=125082197.1.1790620766623&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
@@ -49749,7 +49828,7 @@
       "https://nexusconnect.io/?__hstc=125082197.fdf5b847ed8e3e1fdd372518f851691b.1795678221940.1795678221940.1795678221940.1&__hssc=125082197.1.1795678221940&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://portal.claroty.com/#/page/partner-reg"
     ],
-    "last_checked": "2026-12-11T11:59:20.911776+00:00",
+    "last_checked": "2026-12-12T11:31:28.528352+00:00",
     "first_seen": "2026-08-24T11:53:45.616887+00:00"
   },
   "SentinelOne": {
@@ -49882,7 +49961,7 @@
       "https://www.sentinelone.com/why-sentinelone/",
       "https://www.sentinelone.com/why-sentinelone/?utm_medium=direct"
     ],
-    "last_checked": "2026-12-11T11:59:23.451577+00:00",
+    "last_checked": "2026-12-12T11:31:31.076806+00:00",
     "first_seen": "2026-08-24T11:53:53.270767+00:00"
   },
   "Similarweb": {
@@ -50058,6 +50137,7 @@
       "https://soundcloud.com/pages/privacy",
       "https://start-chat.com/slack/similarweb/HHdYbp?UID=45181469-6dc8-406f-a045-de303d330216.1796990365186&kt=1796990365&kr=https%3A%2F%2Fwww.similarweb.com%2Fcorp%2Fcareers%2F",
       "https://start-chat.com/slack/similarweb/HHdYbp?UID=614079b1-60bc-4556-ab35-4fff57468886.1796818495590&kt=1796818495&kr=https%3A%2F%2Fwww.similarweb.com%2Fcorp%2Fcareers%2F",
+      "https://start-chat.com/slack/similarweb/HHdYbp?UID=b45d2c45-3229-4ff7-bef9-965c6777fe05.1797075092804&kt=1797075093&kr=https%3A%2F%2Fwww.similarweb.com%2Fcorp%2Fcareers%2F",
       "https://start-chat.com/slack/similarweb/HHdYbp?UID=d2e1d3f5-d2ef-4a5f-b23d-fb9753629754.1796904643699&kt=1796904643&kr=https%3A%2F%2Fwww.similarweb.com%2Fcorp%2Fcareers%2F",
       "https://support.giphy.com/hc/en-us/articles/360020028332-GIPHY-Privacy-Policy",
       "https://support.scribd.com/hc/en-us/articles/210129366-Privacy-policy",
@@ -50197,7 +50277,7 @@
       "https://www.similarweb.com/website/",
       "https://www.tiktok.com/legal/privacy-policy?lang=en"
     ],
-    "last_checked": "2026-12-11T11:59:28.485710+00:00",
+    "last_checked": "2026-12-12T11:31:36.988904+00:00",
     "first_seen": "2026-08-24T11:54:18.990091+00:00"
   },
   "Kaltura": {
@@ -50332,7 +50412,7 @@
       "https://subscription.kaltura.com/purchase-manager/purchase-manager/kms-free-trial",
       "https://subscription.kaltura.com/purchase-manager/purchase-manager/media-services-free-trial"
     ],
-    "last_checked": "2026-12-11T11:59:32.703836+00:00",
+    "last_checked": "2026-12-12T11:31:41.225978+00:00",
     "first_seen": "2026-08-24T11:54:52.388267+00:00"
   },
   "Global-e": {
@@ -50412,6 +50492,7 @@
       "https://www.global-e.com/careers/[#DSR_FORM_URL#]",
       "https://www.global-e.com/careers/a5-27f/",
       "https://www.global-e.com/careers/a6-658/",
+      "https://www.global-e.com/careers/a8-676/",
       "https://www.global-e.com/careers/a8-86a/",
       "https://www.global-e.com/careers/ae-279/",
       "https://www.global-e.com/careers/ae-570/",
@@ -50465,7 +50546,7 @@
       "https://www.global-e.com/success-stories/",
       "https://www.linkedin.com/legal/privacy-policy"
     ],
-    "last_checked": "2026-12-11T11:59:35.913645+00:00",
+    "last_checked": "2026-12-12T11:31:44.494262+00:00",
     "first_seen": "2026-08-24T11:55:34.603178+00:00"
   },
   "Bringg": {
@@ -50491,7 +50572,7 @@
       "https://www.bringg.com/services",
       "https://www.linkedin.com/company/bringg/"
     ],
-    "last_checked": "2026-12-11T12:00:02.510716+00:00",
+    "last_checked": "2026-12-12T11:32:11.170719+00:00",
     "first_seen": "2026-08-24T11:55:41.147380+00:00"
   },
   "Deep Instinct": {
@@ -50550,7 +50631,7 @@
       "https://www.magnite.com/legal/advertising-technology-privacy-policy/",
       "https://www.techtarget.com/privacy-policy-may25/?utm_source=cmp&utm_medium=banner&utm_campaign=consent&utm_term=privacy"
     ],
-    "last_checked": "2026-12-11T12:00:07.652920+00:00",
+    "last_checked": "2026-12-12T11:32:16.319838+00:00",
     "first_seen": "2026-08-24T11:55:49.807894+00:00"
   },
   "AI21 Labs": {
@@ -50577,7 +50658,7 @@
       "https://www.ai21.com/terms-policies/acceptable-use/",
       "https://www.ai21.com/terms-policies/privacy-policy/"
     ],
-    "last_checked": "2026-12-11T12:00:14.328834+00:00",
+    "last_checked": "2026-12-12T11:32:42.915315+00:00",
     "first_seen": "2026-08-24T11:55:56.351543+00:00"
   },
   "Axonius": {
@@ -50614,7 +50695,7 @@
       "https://www.axonius.com/company/careers/open-jobs?gh_jid=8203799003",
       "https://www.axonius.com/company/careers/open-jobs?gh_jid=8217221003"
     ],
-    "last_checked": "2026-12-11T12:00:19.388197+00:00",
+    "last_checked": "2026-12-12T11:32:48.002620+00:00",
     "first_seen": "2026-08-24T11:55:58.666226+00:00"
   },
   "Hunters": {
@@ -50643,7 +50724,7 @@
       "https://www.linkedin.com/legal/privacy-policy",
       "https://www.redditinc.com/policies/privacy-policy"
     ],
-    "last_checked": "2026-12-11T12:00:19.708841+00:00",
+    "last_checked": "2026-12-12T11:32:48.303834+00:00",
     "first_seen": "2026-08-24T11:56:02.089788+00:00"
   },
   "Torq": {
@@ -50689,7 +50770,7 @@
       "https://torq.io/what-is-an-agentic-soc/",
       "https://www.linkedin.com/posts/torqio_sko-2025-recap-activity-7295804015567638528-Vuzk/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAgBBzgB84yCTffuo8kH-Pd8vVpDr_srufU"
     ],
-    "last_checked": "2026-12-11T12:00:23.263454+00:00",
+    "last_checked": "2026-12-12T11:32:52.043339+00:00",
     "first_seen": "2026-08-24T11:56:05.887941+00:00"
   },
   "Pentera": {
@@ -50737,7 +50818,7 @@
       "https://trust.pentera.io/",
       "https://www.glassdoor.com/Overview/Working-at-Pentera-EI_IE2926360.11,18.htm"
     ],
-    "last_checked": "2026-12-11T12:00:33.183027+00:00",
+    "last_checked": "2026-12-12T11:32:58.599062+00:00",
     "first_seen": "2026-08-24T11:56:08.411863+00:00"
   },
   "Explorium": {
@@ -50759,7 +50840,7 @@
       "https://www.explorium.ai/resource-center/",
       "https://www.explorium.ai/use-case/gtm-engineering/"
     ],
-    "last_checked": "2026-12-11T12:00:36.608876+00:00",
+    "last_checked": "2026-12-12T11:33:01.265148+00:00",
     "first_seen": "2026-08-24T11:56:13.472111+00:00"
   },
   "DoubleVerify": {
@@ -50851,7 +50932,7 @@
       "https://pub.doubleverify.com/login/form?startURL%3D%252FDVPSCommunitiesLanding%253FdvpsReturnUrl%253Dhttps%25253A%25252F%25252Fpub.doubleverify.com%25252Fhome%25252Fauth%25252Ftrigger%25253FbackURL%25253D%2525252Fhome%2526dvpsLoginUrl%253Dhttps%25253A%25252F%25252Fpub.doubleverify.com%25252Flogin&sa=D&source=docs&ust=1750947395307055&usg=AOvVaw3g7KBaEqOH5vFLibtxbvJk",
       "https://trust.doubleverify.com/"
     ],
-    "last_checked": "2026-12-11T12:00:36.837060+00:00",
+    "last_checked": "2026-12-12T11:33:01.373402+00:00",
     "first_seen": "2026-08-24T11:56:40.101952+00:00"
   },
   "Papaya Global": {
@@ -51012,7 +51093,7 @@
       "https://www.papayaglobal.com/workforce-payment-rails/",
       "https://www.papayaglobal.com/ynwa-offer-legal-tc/"
     ],
-    "last_checked": "2026-12-11T12:00:41.003974+00:00",
+    "last_checked": "2026-12-12T11:33:05.601553+00:00",
     "first_seen": "2026-08-24T11:56:44.332649+00:00"
   },
   "Rapyd": {
@@ -51055,7 +51136,7 @@
       "https://www.rapyd.net/security-compliance/security-center/report-a-bug/",
       "https://www.rapyd.net/security-compliance/site-privacy-policy#dont-sell"
     ],
-    "last_checked": "2026-12-11T12:00:44.909470+00:00",
+    "last_checked": "2026-12-12T11:33:09.751286+00:00",
     "first_seen": "2026-08-24T11:56:52.909306+00:00"
   },
   "Bizzabo": {
@@ -51126,7 +51207,7 @@
       "https://www.gartner.com/reviews/product/bizzabo-event-experience-os",
       "https://www.linkedin.com/legal/privacy-policy"
     ],
-    "last_checked": "2026-12-11T12:00:47.286265+00:00",
+    "last_checked": "2026-12-12T11:33:11.940483+00:00",
     "first_seen": "2026-08-24T11:56:56.712300+00:00"
   },
   "Trigo": {
@@ -51167,7 +51248,7 @@
       "https://www.trigoretail.com/retail-intelligence/",
       "https://www.trigoretail.com/self-checkout-ai-loss-prevention/"
     ],
-    "last_checked": "2026-12-11T12:00:50.746068+00:00",
+    "last_checked": "2026-12-12T11:33:15.407353+00:00",
     "first_seen": "2026-08-24T11:57:05.421426+00:00"
   },
   "HoneyBook": {
@@ -51236,7 +51317,7 @@
       "https://www.honeybook.com/whyhoneybook",
       "https://www.osano.com/?utm_campaign=cmp&utm_source=cmp-dialog&utm_medium=banner"
     ],
-    "last_checked": "2026-12-11T12:01:17.360192+00:00",
+    "last_checked": "2026-12-12T11:33:42.037133+00:00",
     "first_seen": "2026-08-24T11:57:16.227112+00:00"
   },
   "Verbit": {
@@ -51274,7 +51355,7 @@
       "https://verbit.ai/pricing-package/",
       "https://verbit.ai/trust-data-policy/"
     ],
-    "last_checked": "2026-12-11T12:01:22.262501+00:00",
+    "last_checked": "2026-12-12T11:33:46.588910+00:00",
     "first_seen": "2026-08-24T11:57:21.209861+00:00"
   },
   "Personetics": {
@@ -51340,7 +51421,7 @@
       "https://personetics.com/us/careers/co/united-state/66.F60/ai-customer-success-partner-north-america/all",
       "https://www-us.personetics.com/careers/"
     ],
-    "last_checked": "2026-12-11T12:01:26.579012+00:00",
+    "last_checked": "2026-12-12T11:33:50.309289+00:00",
     "first_seen": "2026-08-24T11:57:41.688624+00:00"
   },
   "Redis": {
@@ -51409,7 +51490,7 @@
       "https://support.redislabs.com/hc/en-us",
       "https://university.redis.io/academy"
     ],
-    "last_checked": "2026-12-11T12:01:35.150227+00:00",
+    "last_checked": "2026-12-12T11:33:57.845079+00:00",
     "first_seen": "2026-08-24T11:58:08.513089+00:00"
   },
   "Gett": {
@@ -51463,7 +51544,7 @@
       "https://www.gett.com/uk/supply-partners/",
       "https://www.glassdoor.com/Overview/Working-at-Gett-EI_IE810731.11,15.htm"
     ],
-    "last_checked": "2026-12-11T12:01:41.015828+00:00",
+    "last_checked": "2026-12-12T11:34:01.813582+00:00",
     "first_seen": "2026-08-24T11:58:14.087729+00:00"
   },
   "Playtika": {
@@ -51507,7 +51588,7 @@
       "https://www.playtika.com/promotion-official-rules/",
       "https://www.playtikagrowth.com/"
     ],
-    "last_checked": "2026-12-11T12:01:46.436934+00:00",
+    "last_checked": "2026-12-12T11:34:05.728868+00:00",
     "first_seen": "2026-08-24T11:58:19.369016+00:00"
   },
   "Moon Active": {
@@ -51543,6 +51624,7 @@
       "https://mooncareers.com/premium-domains-for-sale/q/recruitment & staffing",
       "https://mooncareers.com/views/dashboard/index.php",
       "https://trademark.io/",
+      "https://www.atom.com/ai-ad-generator",
       "https://www.atom.com/ai-domains-for-sale",
       "https://www.atom.com/ai-naming",
       "https://www.atom.com/ai-testing",
@@ -51601,13 +51683,17 @@
       "https://www.atom.com/sapphire/all",
       "https://www.atom.com/semantic-search/more-like/MoonCareers.com",
       "https://www.atom.com/si-domains-for-sale",
+      "https://www.atom.com/sites",
+      "https://www.atom.com/sites#front-desk",
+      "https://www.atom.com/sites#grow",
+      "https://www.atom.com/sites#your-team",
       "https://www.atom.com/smart-transfer",
       "https://www.atom.com/trademark-filing",
       "https://www.atom.com/ultra-premium-marketplace/all",
       "https://www.atom.com/whois",
       "https://www.tailorbrands.com/lp/prt/atom-com-aff?coupon=&state=&transaction_id=10298468517987ccb9004d223f187c"
     ],
-    "last_checked": "2026-12-11T12:01:52.623236+00:00",
+    "last_checked": "2026-12-12T11:35:10.603946+00:00",
     "first_seen": "2026-08-24T11:58:25.272138+00:00"
   },
   "Outbrain": {
@@ -51647,7 +51733,7 @@
       "https://www.teads.com/teads-careers/job-openings/",
       "https://www.teads.com/zh/teads-careers/"
     ],
-    "last_checked": "2026-12-11T12:01:55.635038+00:00",
+    "last_checked": "2026-12-12T11:35:13.484661+00:00",
     "first_seen": "2026-08-24T11:58:28.321360+00:00"
   },
   "VAST Data": {
@@ -52047,7 +52133,7 @@
       "https://www.vastdata.com/vast-data-platform-explained",
       "https://www.vastdata.com/vast-forward"
     ],
-    "last_checked": "2026-12-11T12:02:00.006840+00:00",
+    "last_checked": "2026-12-12T11:35:18.523960+00:00",
     "first_seen": "2026-08-24T11:59:55.040436+00:00"
   },
   "XM Cyber": {
@@ -52081,6 +52167,7 @@
       "https://xmcyber.com/platform/vulnerability-risk-managament/",
       "https://xmcyber.com/platform/vulnerability-risk-management/",
       "https://xmcyber.com/technology-integration/",
+      "https://xmcyber.com/use-case/",
       "https://xmcyber.com/use-case/audit-compliance/",
       "https://xmcyber.com/use-case/automated-security-validation/",
       "https://xmcyber.com/use-case/continuous-controls-monitoring/",
@@ -52098,9 +52185,10 @@
       "https://xmcyber.com/use-case/use-case-secure-your-ma-strategy/",
       "https://xmcyber.com/use-case/use-case-soc-optimization/",
       "https://xmcyber.com/use-case/vulnerability-assessment/",
+      "https://xmcyber.com/use-cases/",
       "https://xmcyber.com/why-xm/"
     ],
-    "last_checked": "2026-12-10T12:13:11.073377+00:00",
+    "last_checked": "2026-12-12T11:35:35.281048+00:00",
     "first_seen": "2026-08-24T12:00:00.222417+00:00"
   },
   "Cyolo": {
@@ -52151,7 +52239,7 @@
       "https://cyolo.io/white-papers",
       "https://cyolo.io/white-papers/how-to-take-control-of-third-party-ot-access"
     ],
-    "last_checked": "2026-12-11T12:04:46.944809+00:00",
+    "last_checked": "2026-12-12T11:35:39.320301+00:00",
     "first_seen": "2026-08-24T12:00:05.197277+00:00"
   },
   "Salt Security": {
@@ -52232,7 +52320,7 @@
       "https://status.salt.security/",
       "https://trust.salt.security/"
     ],
-    "last_checked": "2026-12-11T12:04:51.558111+00:00",
+    "last_checked": "2026-12-12T11:35:43.524247+00:00",
     "first_seen": "2026-08-24T12:00:10.197825+00:00"
   },
   "Lightricks": {
@@ -52254,7 +52342,7 @@
       "https://www.lightricks.com/careers/careers?query=&office=all&department=R%26D",
       "https://www.lightricks.com/careers/careers?query=&office=all&department=Sales %26 Marketing"
     ],
-    "last_checked": "2026-12-11T12:04:55.191099+00:00",
+    "last_checked": "2026-12-12T11:35:46.661564+00:00",
     "first_seen": "2026-08-24T12:00:14.355705+00:00"
   },
   "DriveNets": {
@@ -52330,7 +52418,7 @@
       "https://www.redditinc.com/policies/privacy-policy",
       "https://www.spotify.com/uk/legal/privacy-policy/"
     ],
-    "last_checked": "2026-12-11T12:05:04.725259+00:00",
+    "last_checked": "2026-12-12T11:36:31.728005+00:00",
     "first_seen": "2026-08-24T12:00:41.097182+00:00"
   },
   "Fundbox": {
@@ -52355,7 +52443,7 @@
       "https://help.fundbox.com/s/",
       "https://maps.app.goo.gl/gGuNxVFC3e5qVGFL9"
     ],
-    "last_checked": "2026-12-11T12:05:10.355353+00:00",
+    "last_checked": "2026-12-12T11:36:33.612877+00:00",
     "first_seen": "2026-08-24T12:00:44.282961+00:00"
   },
   "BigaBid": {
@@ -52395,7 +52483,7 @@
       "https://careers.myheritage.com/jobs/8463010?gh_jid=8463010",
       "https://careers.myheritage.com/jobs/8463018?gh_jid=8463018"
     ],
-    "last_checked": "2026-12-11T12:05:10.468106+00:00",
+    "last_checked": "2026-12-12T11:36:33.752759+00:00",
     "first_seen": "2026-08-27T20:50:20.604760+00:00"
   },
   "Tailor Brands": {
@@ -52443,7 +52531,7 @@
       "https://www.tailorbrands.com/sp-prom",
       "https://www.tailorbrands.com/start-a-business"
     ],
-    "last_checked": "2026-12-11T12:05:37.072615+00:00",
+    "last_checked": "2026-12-12T11:37:00.421855+00:00",
     "first_seen": "2026-08-27T20:51:17.959555+00:00"
   },
   "Minute Media": {
@@ -52465,6 +52553,7 @@
       "https://recruit-support.sparkhire.com/?__hstc=105140060.2f90f7961bbb819513dcc0b3a5933edb.1790454853577.1790454853577.1790454853577.1&__hssc=105140060.1.1790454853578&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://recruit-support.sparkhire.com/?__hstc=105140060.2f9a7a2acafad4066d9294b4ef2d62eb.1791307053142.1791307053142.1791307053142.1&__hssc=105140060.1.1791307053143&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://recruit-support.sparkhire.com/?__hstc=105140060.32cfdecc355be668a8d670cee3beb9a4.1796325795904.1796325795904.1796325795904.1&__hssc=105140060.1.1796325795904&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
+      "https://recruit-support.sparkhire.com/?__hstc=105140060.3a525a4d8f4b75f602da86b9c7456469.1797075422700.1797075422700.1797075422700.1&__hssc=105140060.1.1797075422700&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
       "https://recruit-support.sparkhire.com/?__hstc=105140060.3f378760611b08cfc9b65079cafd1ceb.1791649837519.1791649837519.1791649837519.1&__hssc=105140060.1.1791649837519&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://recruit-support.sparkhire.com/?__hstc=105140060.4279152746ec4d9994dfbbb9c87c02cb.1793963587158.1793963587158.1793963587158.1&__hssc=105140060.1.1793963587159&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://recruit-support.sparkhire.com/?__hstc=105140060.43e9df15d4979cfa4f78ff0c67d0d563.1790959708920.1790959708920.1790959708920.1&__hssc=105140060.1.1790959708920&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
@@ -52538,6 +52627,7 @@
       "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.2f90f7961bbb819513dcc0b3a5933edb.1790454853577.1790454853577.1790454853577.1&__hssc=105140060.1.1790454853578&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.2f9a7a2acafad4066d9294b4ef2d62eb.1791307053142.1791307053142.1791307053142.1&__hssc=105140060.1.1791307053143&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.32cfdecc355be668a8d670cee3beb9a4.1796325795904.1796325795904.1796325795904.1&__hssc=105140060.1.1796325795904&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
+      "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.3a525a4d8f4b75f602da86b9c7456469.1797075422700.1797075422700.1797075422700.1&__hssc=105140060.1.1797075422700&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
       "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.3f378760611b08cfc9b65079cafd1ceb.1791649837519.1791649837519.1791649837519.1&__hssc=105140060.1.1791649837519&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.4279152746ec4d9994dfbbb9c87c02cb.1793963587158.1793963587158.1793963587158.1&__hssc=105140060.1.1793963587159&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://recruit-support.sparkhire.com/hc/en-us/requests/new?__hstc=105140060.43e9df15d4979cfa4f78ff0c67d0d563.1790959708920.1790959708920.1790959708920.1&__hssc=105140060.1.1790959708920&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
@@ -52660,6 +52750,7 @@
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.2f90f7961bbb819513dcc0b3a5933edb.1790454853577.1790454853577.1790454853577.1&__hssc=105140060.1.1790454853578&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.2f9a7a2acafad4066d9294b4ef2d62eb.1791307053142.1791307053142.1791307053142.1&__hssc=105140060.1.1791307053143&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.32cfdecc355be668a8d670cee3beb9a4.1796325795904.1796325795904.1796325795904.1&__hssc=105140060.1.1796325795904&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
+      "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.3a525a4d8f4b75f602da86b9c7456469.1797075422700.1797075422700.1797075422700.1&__hssc=105140060.1.1797075422700&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.3f378760611b08cfc9b65079cafd1ceb.1791649837519.1791649837519.1791649837519.1&__hssc=105140060.1.1791649837519&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.4279152746ec4d9994dfbbb9c87c02cb.1793963587158.1793963587158.1793963587158.1&__hssc=105140060.1.1793963587159&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.43e9df15d4979cfa4f78ff0c67d0d563.1790959708920.1790959708920.1790959708920.1&__hssc=105140060.1.1790959708920&__hsfp=04c37f235f6c0d6b0134fe8d58033eb2",
@@ -52718,7 +52809,7 @@
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.f99bbf2b6511ed4f3a21bc22c9c69055.1793000540356.1793000540356.1793000540356.1&__hssc=105140060.1.1793000540356&__hsfp=afadd6b3940d6c0b048ce23b6e10e37a",
       "https://www.sparkhire.com/request-a-demo/?__hstc=105140060.ff2ec669264d70e4c3930bcdffc83d68.1789310743895.1789310743895.1789310743895.1&__hssc=105140060.1.1789310743895&__hsfp=5f4c99a096b4446777bfb638a922188a"
     ],
-    "last_checked": "2026-12-11T12:06:02.670408+00:00",
+    "last_checked": "2026-12-12T11:37:22.916554+00:00",
     "first_seen": "2026-08-27T20:51:46.906344+00:00"
   },
   "שופרסל": {
@@ -52789,7 +52880,7 @@
       "https://career.shufersal.co.il/#position-3242",
       "https://career.shufersal.co.il/#position-7036"
     ],
-    "last_checked": "2026-12-11T11:56:28.166486+00:00",
+    "last_checked": "2026-12-12T11:27:46.248648+00:00",
     "first_seen": "2026-09-20T14:32:14.385195+00:00"
   },
   "3sellers": {
@@ -52872,7 +52963,7 @@
       "https://www.3dsellers.com/vs/3dsellers-vs-inkfrog",
       "https://www.google.com/preferences/source?q=3dsellers.com"
     ],
-    "last_checked": "2026-12-11T12:06:07.063347+00:00",
+    "last_checked": "2026-12-12T11:37:27.322995+00:00",
     "first_seen": "2026-09-20T14:41:36.372606+00:00"
   },
   "Reevol": {
@@ -52885,7 +52976,7 @@
       "https://www.reevol.com/request-demo",
       "https://www.reevol.com/service-level-agreement-sla"
     ],
-    "last_checked": "2026-12-11T12:06:10.747194+00:00",
+    "last_checked": "2026-12-12T11:37:30.846969+00:00",
     "first_seen": "2026-09-20T14:41:39.941796+00:00"
   },
   "evoke": {
@@ -52948,8 +53039,10 @@
       "https://www.evokeplc.com/en/jobs/42186/customer-service-team-leader/",
       "https://www.evokeplc.com/en/jobs/42188/customer-service-representative/",
       "https://www.evokeplc.com/en/jobs/42189/customer-service-representative/",
+      "https://www.evokeplc.com/en/jobs/42191/customer-support-specialist-danish/",
       "https://www.evokeplc.com/en/jobs/42193/customer-service-representative/",
       "https://www.evokeplc.com/en/jobs/42194/customer-service-representative/",
+      "https://www.evokeplc.com/en/jobs/42198/customer-service-representative/",
       "https://www.evokeplc.com/en/jobs/42199/customer-service-representative/",
       "https://www.evokeplc.com/en/jobs/saved-jobs/",
       "https://www.evokeplc.com/en/life-at-evoke/",
@@ -53012,7 +53105,7 @@
       "https://www.williamhillgroup.com/careers",
       "https://x.com/evoke_plc"
     ],
-    "last_checked": "2026-12-11T12:06:14.421274+00:00",
+    "last_checked": "2026-12-12T11:37:38.977855+00:00",
     "first_seen": "2026-09-20T14:41:44.764031+00:00"
   },
   "1touch": {
@@ -53051,7 +53144,7 @@
       "https://www.1touch.io/use-cases/mainframe-security",
       "https://www.1touch.io/use-cases/third-party-data-sharing"
     ],
-    "last_checked": "2026-12-11T12:06:17.280245+00:00",
+    "last_checked": "2026-12-12T11:37:42.120611+00:00",
     "first_seen": "2026-09-20T14:41:47.720765+00:00"
   },
   "circles": {
@@ -53066,7 +53159,7 @@
       "https://circlesup.typeform.com/to/mbO4IDgi?qclid=blank",
       "https://expertscommunity.circlesup.com/"
     ],
-    "last_checked": "2026-12-11T12:06:24.593864+00:00",
+    "last_checked": "2026-12-12T11:37:48.047205+00:00",
     "first_seen": "2026-09-20T14:41:54.272245+00:00"
   },
   "365scores": {
@@ -53088,7 +53181,7 @@
       "https://corporate.365scores.com/careers/position/?jobid=F6.472",
       "https://www.365scores.com/"
     ],
-    "last_checked": "2026-12-11T12:06:30.801031+00:00",
+    "last_checked": "2026-12-12T11:37:52.497976+00:00",
     "first_seen": "2026-09-20T14:41:58.347975+00:00"
   },
   "7ai": {
@@ -53113,7 +53206,7 @@
       "https://7ai.com/platform/threat-hunting",
       "https://7ai.com/podcast"
     ],
-    "last_checked": "2026-12-11T12:06:34.668695+00:00",
+    "last_checked": "2026-12-12T11:37:55.510432+00:00",
     "first_seen": "2026-09-20T14:42:01.631227+00:00"
   },
   "Harmony": {
@@ -53142,7 +53235,7 @@
       "https://www.ashbyhq.com",
       "https://www.ashbyhq.com/disclosure"
     ],
-    "last_checked": "2026-12-11T12:06:37.502101+00:00",
+    "last_checked": "2026-12-12T11:37:58.183263+00:00",
     "first_seen": "2026-09-20T14:42:04.498039+00:00"
   },
   "Minute": {
@@ -53157,7 +53250,7 @@
       "https://www.minutegroup.com/policies/anti-slavery-statement",
       "https://www.minutegroup.com/policies/processor-data-processing-addendum"
     ],
-    "last_checked": "2026-12-11T12:06:55.650419+00:00",
+    "last_checked": "2026-12-12T11:38:16.285114+00:00",
     "first_seen": "2026-09-20T14:42:22.638399+00:00"
   },
   "מרכבה - גיוס פומבי": {
@@ -55725,7 +55818,7 @@
       "https://merkava.mrp.gov.il/giusp/index.html#/position/08050465",
       "https://merkava.mrp.gov.il/giusp/index.html#/position/08050659"
     ],
-    "last_checked": "2026-12-11T12:07:36.798299+00:00",
+    "last_checked": "2026-12-12T11:38:44.715538+00:00",
     "first_seen": "2026-10-08T17:57:43.487149+00:00"
   }
 }
