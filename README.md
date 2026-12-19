@@ -61,6 +61,22 @@ cp .env.example .env                              # then fill in what you want
 `JOBMONITOR_GIT_SYNC=1` pulls before each run and commits + pushes `data/`
 and `reports/` after it.
 
+**Shortcuts (Makefile).** The same steps are wrapped as make targets:
+
+| | macOS | Windows |
+|---|---|---|
+| First time: setup, install the daily job, run once | `make first-mac` | `make first-windows` |
+| Test: run the scheduled job now, follow its log | `make test-mac` | `make test-windows` |
+| Renew: reinstall the daily job | `make renew-mac` | `make renew-windows` |
+
+Add `TIME=07:30` to change the daily time (default 09:00 local). macOS
+has `make` already; on Windows install it once with
+`winget install ezwinports.make` and open a new PowerShell window. The
+Windows setup (`scheduling/setup_windows.ps1`) finds a real Python 3.11+
+and skips the Microsoft Store `python.exe` shortcut.
+
+Or run the steps by hand:
+
 **macOS (launchd):**
 
 ```bash
