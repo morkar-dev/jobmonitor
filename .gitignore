@@ -222,3 +222,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local scheduled-run logs (run_daily.sh / run_daily.ps1)
+logs/

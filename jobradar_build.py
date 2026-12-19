@@ -22,11 +22,18 @@ sync once a day in both directions.
 
 import html
 import json
+import os
 import re
+import tempfile
 from datetime import date, datetime, timezone
 
 TRACKER_PATH = "reports/relevant_jobs.md"
-OUT_PATH = "/tmp/jobradar_artifact.html"
+# /tmp on macOS/Linux (where the Claude session side expects it); the
+# system temp dir on Windows, which has no /tmp. JOBRADAR_OUT overrides.
+OUT_PATH = os.environ.get("JOBRADAR_OUT") or os.path.join(
+    "/tmp" if os.path.isdir("/tmp") else tempfile.gettempdir(),
+    "jobradar_artifact.html",
+)
 
 BULLET_RE = re.compile(r"^- \[([ x])\] \*\*(.+?)\*\* — (.+?) \((\d+)%\) — \[link\]\((.+?)\)$")
 HEADER_RE = re.compile(r"^## (\d{4}-\d{2}-\d{2})$")

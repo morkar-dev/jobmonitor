@@ -7,7 +7,6 @@ Hebrew keywords: מתכנת/ת, מפתח/ת, ג'וניור, ללא ניסיון,
 ## Setup
 
 ```bash
-cd job_monitor
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -42,14 +41,53 @@ python main.py --site "HiBob"
 
 (name must match an entry in `config.py`)
 
-## Automate it
+## Automate it (runs locally, not on GitHub Actions)
 
-Run on a schedule with cron (macOS/Linux) or Task Scheduler (Windows), e.g.
-every morning at 9am:
+The daily run happens on your own computer. Running the scraper from
+GitHub Actions' shared IPs got it flagged as bot traffic, so the Actions
+workflow is now manual-only. Use **one** machine for the schedule: two
+machines would each keep their own `data/seen_jobs.json`.
 
+One-time setup (Python 3.11+):
+
+```bash
+python3 -m venv venv
+venv/bin/pip install -r requirements.txt          # Windows: venv\Scripts\pip
+venv/bin/python -m playwright install chromium    # Windows: venv\Scripts\python
+cp .env.example .env                              # then fill in what you want
 ```
-0 9 * * * cd /path/to/job_monitor && ./venv/bin/python main.py >> run.log 2>&1
+
+`.env` settings (all optional): `GEMINI_API_KEY` enables the LLM matcher;
+`JOBMONITOR_GIT_SYNC=1` pulls before each run and commits + pushes `data/`
+and `reports/` after it.
+
+**macOS (launchd):**
+
+```bash
+./scheduling/install_macos.sh          # daily at 09:00 local time
+./scheduling/install_macos.sh 7 30     # or pick a time
+launchctl kickstart gui/$(id -u)/com.jobmonitor.daily   # test run now
+tail -f logs/run_daily.log
+./scheduling/install_macos.sh --uninstall
 ```
+
+A Mac that is asleep at the scheduled time runs the job on wake; one
+that is shut down skips that day.
+
+**Windows (Task Scheduler)**, in PowerShell from the repo folder:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scheduling\install_windows.ps1              # 09:00
+powershell -ExecutionPolicy Bypass -File scheduling\install_windows.ps1 -Time 07:30
+Start-ScheduledTask -TaskName JobMonitorDaily       # test run now
+Get-Content logs\run_daily.log -Wait
+powershell -ExecutionPolicy Bypass -File scheduling\install_windows.ps1 -Uninstall
+```
+
+A missed run (PC off or asleep) starts as soon as possible afterwards.
+
+To run once by hand: `./run_daily.sh` (macOS/Linux) or
+`powershell -ExecutionPolicy Bypass -File run_daily.ps1` (Windows).
 
 ## How compatibility scoring works
 

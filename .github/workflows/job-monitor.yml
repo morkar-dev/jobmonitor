@@ -1,11 +1,12 @@
-name: Daily Job Monitor
+name: Job Monitor (manual only)
 
 on:
-  schedule:
-    # GitHub Actions cron always runs in UTC -- there's no "timezone" field
-    # for the schedule trigger. 10:00 UTC = 13:00 Israel time during IDT
-    # (summer, UTC+3); during IST (winter, UTC+2) this runs at 12:00 instead.
-    - cron: "0 10 * * *"
+  # No schedule: the daily run happens locally (run_daily.sh on macOS via
+  # launchd, run_daily.ps1 on Windows via Task Scheduler -- see
+  # scheduling/). Scraping ~210 sites from GitHub's shared Actions IPs got
+  # flagged as bot traffic and was the likely cause of the account
+  # suspension, so this workflow is now manual-only (Actions tab -> Run
+  # workflow) for one-off runs.
   workflow_dispatch: {}
 
 permissions:
