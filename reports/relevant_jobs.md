@@ -14115,3 +14115,10 @@ Check a box on GitHub once you've submitted your application for that job.
 - [ ] **מרכבה - גיוס פומבי** — סגן/ית (מנהל/ת מרחב) (רמלה | מרכז) (10%) — [link](https://merkava.mrp.gov.il/giusp/index.html#/position/08090438)
 - [ ] **מרכבה - גיוס פומבי** — סגן/ית (מנהל/ת מרחב) (באר שבע | דרום) (0%) — [link](https://merkava.mrp.gov.il/giusp/index.html#/position/08090972)
 - [ ] **מרכבה - גיוס פומבי** — ממונה (רכז/ת חולית חקירות) (חולון | מרכז) (10%) — [link](https://merkava.mrp.gov.il/giusp/index.html#/position/08090811)
+
+## 2026-12-26
+- [ ] **Amazon Israel** — Log in (0%) — [link](https://atoz.amazon.work/en-us/jobs/locations/israel/tel-aviv?sourceUrl=atoz.amazon&adobe_mc=MCMID%3D41651113518542818536338997157055097421%7CMCORGID%3DCCBC879D5572070E7F000101%2540AdobeOrg%7CTS%3D1798274248#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Flocations%2Fisrael%2Ftel-aviv)
+- [ ] **Fireblocks** — Live chat (0%) — [link](https://start-chat.com/slack/fireblocks/p40AzH?UID=22b12570-9506-44c0-b936-f0951b21d20d.1798274695847&kt=1798274696&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers)
+- [ ] **Fireblocks** — Live chat (0%) — [link](https://start-chat.com/tg/fireblocks/rqaBUr?UID=22b12570-9506-44c0-b936-f0951b21d20d.1798274695847&kt=1798274696&kr=https%3A%2F%2Fwww.fireblocks.com%2Fcareers)
+- [ ] **Seal Security** — Chat with an expert (0%) — [link](https://start-chat.com/slack/seal.security/fDjf3c?UID=5dbbc044-ed28-4bba-bb8c-193e7b6eb550.1798274757072&kt=1798274757&kr=https%3A%2F%2Fwww.seal.security%2Fcompany%2Fcareers)
+- [ ] **אינטרנט רימון** — קרא עוד >> (0%) — [link](https://rimon.net.il/articles/digital_classroom/)
